@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/ui";
-import { Pathway } from "@/components/Pathway";
-export const metadata: Metadata = { title: "Road to the World" };
+import { PageHero, CtaBand, Btn } from "@/components/ui";
+import { Pathway, type Stage } from "@/components/Pathway";
 
-export type Stage = { name: string; tagline: string; intro: string[]; focus: string[]; goal: string };
+export const metadata: Metadata = {
+  title: "Road to the World",
+  description: "The Teqball Mumbai athlete development roadmap: six stages from first touch to representing India.",
+};
 
 const STAGES: Stage[] = [
   {
@@ -113,10 +115,16 @@ const STAGES: Stage[] = [
 export default function RoadPage() {
   return (
     <>
-      <PageHero title="The Road to the World" sub="Athlete Development Roadmap: from first touch to representing India.">
-        <p className="page-sub">Teqball Mumbai isn&apos;t a place you drop in to play once. It&apos;s a pathway.<br />Our development model is designed to take players through every stage of their Teqball journey, from discovering the sport and building fundamentals to competing at the highest levels and inspiring the next generation.</p>
-      </PageHero>
-      <Pathway stages={STAGES} />
+      <PageHero crumb="Road to the World" title="The road to the world" sub="Teqball Mumbai isn't a place you drop in to play once. It's a pathway: six stages that take players from discovering the sport to competing at the highest level and inspiring the next generation." />
+      <section className="section section--alt">
+        <div className="container">
+          <div className="section-head"><div><div className="eyebrow">Athlete development roadmap</div><h2>From first touch to <span className="accent">representing India</span></h2></div></div>
+          <Pathway stages={STAGES} />
+        </div>
+      </section>
+      <CtaBand title="Start at stage one" text="Community sessions are open to every age and level. That's where every journey on this page begins.">
+        <Btn href="/train" arrow>Find your programme</Btn>
+      </CtaBand>
     </>
   );
 }

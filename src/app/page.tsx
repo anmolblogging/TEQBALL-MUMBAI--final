@@ -1,107 +1,164 @@
+import Image from "next/image";
 import Link from "next/link";
-import { PageHero, HeroPhoto, TextLink, HeroStats } from "@/components/ui";
+import { StatBar, SectionHead, Btn, CtaBand, PlayerCard } from "@/components/ui";
+import ResultCard from "@/components/ResultCard";
+import StoryCard from "@/components/StoryCard";
+import { ArrowRight, Users, Trophy, Handshake } from "@/components/icons";
+import { getPerson, RECORDS, resultKind, LEAGUE_WINNERS, type Person } from "@/data";
+import { STORIES } from "@/data/stories";
 
-const STORIES = [
-  { cat: "International Journey", title: "Sample: The road to Bahrain" },
-  { cat: "Mumbai Teq League", title: "Sample: Inside Season 7" },
-  { cat: "Behind the Scenes", title: "Sample: A day of training" },
-];
+const FEATURED = ["vinitjain", "shizakhan", "atharvasakpal", "glennwilliams"].map(getPerson).filter(Boolean) as Person[];
+const RANK = { gold: 0, silver: 1 } as Record<string, number>;
+const LATEST = RECORDS.filter((r) => r.year >= 2024 && resultKind(r.result) in RANK)
+  .sort((a, b) => b.year - a.year || RANK[resultKind(a.result)] - RANK[resultKind(b.result)])
+  .slice(0, 6);
+
+const JOURNEY = [
+  ["2019", <>Vinit Jain wins <b>India&apos;s first-ever international teqball match</b> at the 1st Asian-Pacific Teqball Cup, China.</>],
+  ["2021", <>Vinit Jain <b>founds Teqball Mumbai</b> and wins Gold at the 1st Teqball Beach National Championship.</>],
+  ["2022–24", <>The squad competes across <b>three continents</b>: World Series in Paris, Poland and Vietnam; World Championships in Germany, Thailand and Vietnam.</>],
+  ["2025", <>Atharva Sakpal represents India at the <b>Asian Youth Games, Bahrain</b>, with Vinit Jain as Team India coach.</>],
+  ["2026", <>Vinit Jain <b>tops the Men&apos;s Singles</b> Asian Games Selection Trials in Nashik.</>],
+] as const;
 
 export default function Home() {
+  const latestSeason = LEAGUE_WINNERS[LEAGUE_WINNERS.length - 1];
   return (
     <>
-      <PageHero tight={false} title={<>From Mumbai.<br />For India.<br />Built for the world.</>}
-        sub="Teqball Mumbai is India's high-performance teqball ecosystem: a national-standard club, a talent pathway, and the training ground behind the country's first Asian Youth Games teqball representative.">
-        <div className="cta-row">
-          <Link className="btn btn-primary" href="/about">Discover Teqball Mumbai</Link>
-          <Link className="btn btn-outline" href="/athletes">Meet Our Athletes</Link>
-          <Link className="btn btn-outline" href="/train">Train With Us</Link>
-          <Link className="btn btn-outline" href="/sponsors">Partner With Us</Link>
+      <section className="hero">
+        <div className="container hero-grid">
+        <div className="hero-content">
+          <div className="eyebrow-chip"><i />Est. 2021 · Andheri, Mumbai</div>
+          <h1>From Mumbai. For India. <em>Built for the world.</em></h1>
+          <p className="hero-lede">India&apos;s high-performance teqball club: a national-standard squad, a talent pathway, and the training ground behind the country&apos;s first Asian Youth Games teqball representative.</p>
+          <div className="btn-row">
+            <Btn href="/athletes" arrow>Meet the squad</Btn>
+            <Btn href="/train" variant="ghost">Train with us</Btn>
+          </div>
         </div>
-        <HeroStats stats={[
-          { n: "2021", l: "Founded by Vinit Jain" },
-          { n: "7", l: "Mumbai Teq League seasons completed" },
-          { n: "300+", l: "Athletes developed since founding" },
-          { n: "12+", l: "International tours" },
-        ]} />
-      </PageHero>
-
-      <HeroPhoto src="/images/nationals-nashik-2025.jpg" caption="Teqball Mumbai athletes at the 6th Teqball Open National Championship, Nashik, June 2025." />
-
-      <div className="section">
-        <div className="section-label">Who we are</div>
-        <p className="lede">Teqball Mumbai is a high-performance teqball club and ecosystem founded by Vinit Jain in 2021, running an athlete development pathway, the Mumbai Teq League, and the training ground behind India&apos;s Asian Youth Games teqball representative, built around teqball, the football-based table sport now on the programme at major multi-sport games across Asia.</p>
-      </div>
-
-      <div className="section">
-        <h2>The Athletes</h2>
-        <div className="roster mini">
-          <Link href="/athletes?id=vinitjain" className="card real"><div className="plate">VJ</div><h3>Vinit Jain</h3><div className="cat">Founder &amp; Team India Coach</div><div className="headline">Team India Coach, 2025 Asian Youth Games</div></Link>
-          <Link href="/athletes?id=shizakhan" className="card real"><div className="plate">SK</div><h3>Shiza Khan</h3><div className="cat">Senior Athlete</div><div className="headline">National Champion, Women&apos;s Doubles, 2022</div></Link>
-          <Link href="/athletes?id=atharvasakpal" className="card real"><div className="plate">AS</div><h3>Atharva Sakpal</h3><div className="cat">Youth Athlete</div><div className="headline">National Champion &amp; Asian Youth Games 2025</div></Link>
+        <figure className="hero-figure">
+          <div className="frame">
+            <Image src="/images/nationals-nashik-2025.jpg" alt="Teqball Mumbai athletes at the 6th Teqball Open National Championship, Nashik, June 2025" fill priority sizes="(max-width: 960px) 100vw, 560px" />
+          </div>
+          <figcaption>The squad at the 6th Teqball Open National Championship, Nashik, June 2025.</figcaption>
+        </figure>
         </div>
-        <p style={{ marginTop: 18 }}><TextLink href="/athletes">View the full roster</TextLink></p>
-      </div>
+      </section>
 
-      <div className="section">
-        <h2>From Mumbai to the World</h2>
-        <div className="timeline">
-          <div className="tl-item"><div className="tl-year">2019</div><div className="tl-body">Vinit Jain wins India&apos;s first-ever international Teqball match at the 1st Asian-Pacific Teqball Cup, China (Rank 5), two years before founding the club.</div></div>
-          <div className="tl-item"><div className="tl-year">2021</div><div className="tl-body">Vinit Jain founds Teqball Mumbai and wins Gold at the 1st Teqball Beach National Championship.</div></div>
-          <div className="tl-item"><div className="tl-year">2022–24</div><div className="tl-body">The squad competes across three continents: World Series (Paris, Poland, Vietnam), World Championships (Germany, Thailand, Vietnam), and tours through Dubai, Spain and Thailand.</div></div>
-          <div className="tl-item"><div className="tl-year">2025</div><div className="tl-body">Atharva Sakpal represents India at the Asian Youth Games, Bahrain, ranking 9th, with founder Vinit Jain as Team India Coach.</div></div>
-          <div className="tl-item unconfirmed"><div className="tl-year">2026</div><div className="tl-body">Vinit Jain tops the Men&apos;s Singles Asian Games Selection Trials in Nashik.</div><div className="tl-tag">Needs confirmation: final Asian Games 2026 squad not yet announced</div></div>
+      <StatBar stats={[
+        { n: "2021", l: "Founded by Vinit Jain in Mumbai" },
+        { n: "7", l: "Mumbai Teq League seasons completed" },
+        { n: "300+", l: "Athletes developed since founding" },
+        { n: "12+", l: "International tours across three continents" },
+      ]} />
+
+      <section className="section">
+        <div className="container split">
+          <div>
+            <div className="eyebrow">Who we are</div>
+            <h2>India&apos;s home of <span className="accent">high-performance</span> teqball</h2>
+            <p className="lede" style={{ marginTop: 20 }}>Founded by Vinit Jain in 2021, Teqball Mumbai runs a complete ecosystem around the football-based table sport now on the programme at major multi-sport games across Asia.</p>
+            <ul className="checklist" style={{ marginTop: 28 }}>
+              <li><b>An athlete pathway</b> from first touch to national selection</li>
+              <li><b>The Mumbai Teq League</b>, the city&apos;s season-long competition</li>
+              <li><b>National champions</b> in singles, doubles, mixed, youth and sub-junior</li>
+            </ul>
+            <div className="btn-row"><Btn href="/about" variant="outline" arrow>Our story</Btn></div>
+          </div>
+          <figure className="split-media" style={{ margin: 0 }}>
+            <Image src="/images/vinit-ronaldinho-2019-v2.jpg" alt="Founder Vinit Jain with Ronaldinho at the 2019 Asian-Pacific Teqball Cup, China" fill sizes="(max-width: 960px) 100vw, 600px" style={{ objectPosition: "center 20%" }} />
+            <div className="media-badge">Vinit Jain &amp; Ronaldinho<small>Asian-Pacific Teqball Cup, China, 2019</small></div>
+          </figure>
         </div>
-        <p style={{ marginTop: 18 }}><TextLink href="/about">See the full journey</TextLink></p>
-      </div>
+      </section>
 
-      <div className="feature-band" style={{ margin: "40px 0" }}>
-        <h2>From our club to the Asian stage</h2>
-        <p>In October 2025, teqball made its debut at the Asian Youth Games in Bahrain, and Teqball Mumbai&apos;s Atharva Sakpal wore India&apos;s colours and finished 9th in Men&apos;s Singles, with club founder Vinit Jain serving as Team India Coach.</p>
-        <p style={{ marginTop: 16 }}><TextLink href="/asian-youth-games">Read the story</TextLink></p>
-      </div>
-
-      <div className="section">
-        <h2>More Than a Sport</h2>
-        <p className="lede">Teqball sharpens the first touch, control and decision-making that footballers rely on, which is why Teqball Mumbai&apos;s ecosystem crosses over with professional football, through partners including Mumbai City FC and All Stars FC.</p>
-        <p style={{ marginTop: 14 }}><TextLink href="/more-than-a-sport">See the connection</TextLink></p>
-      </div>
-
-      <div className="section">
-        <h2>Mumbai Teq League</h2>
-        <p className="lede">Now in its 7th season, the Mumbai Teq League has brought 300+ athletes through its ranks. Season 7 has just concluded with 48 players competing.</p>
-        <p style={{ marginTop: 14 }}><TextLink href="/league">Explore the league</TextLink></p>
-      </div>
-
-      <div className="section">
-        <h2>Train With Us</h2>
-        <div className="filterbar" style={{ marginTop: 0 }}>
-          {["Elite Athlete", "Development", "Beginner & Community", "Corporate & Group", "School & College"].map((p) => (
-            <Link href="/train" className="pill" key={p}>{p}</Link>
-          ))}
+      <section className="section section--alt">
+        <div className="container">
+          <SectionHead eyebrow="The squad" title={<>Meet the <span className="accent">athletes</span></>} link="/athletes" linkLabel="Full squad" />
+          <div className="player-grid reveal-group">
+            {FEATURED.map((p) => <PlayerCard key={p.id} p={p} />)}
+          </div>
         </div>
-        <p style={{ marginTop: 16 }}><TextLink href="/train">Find your programme</TextLink></p>
-      </div>
+      </section>
 
-      <div className="section">
-        <div className="partner-strip">Built with support from <b>Mumbai City FC</b> · <b>All Stars FC</b> · <b>Royal Sports</b> (Kit Partner) · <b>Max Protein</b> (Protein Partner)</div>
-        <p style={{ marginTop: 14 }}><TextLink href="/sponsors">See all partners</TextLink></p>
-      </div>
-
-      <div className="section">
-        <h2>Stories from the Movement</h2>
-        <div className="story-grid">
-          {STORIES.map((s) => (
-            <div className="story-card" key={s.title}><div className="story-cat">{s.cat}</div><h3>{s.title}</h3><p>Sample story teaser. Replace with real editorial content.</p></div>
-          ))}
+      <section className="section section--dark">
+        <div className="container split">
+          <div>
+            <div className="eyebrow">Asian Youth Games · Bahrain 2025</div>
+            <h2>From our club to the <span className="accent">Asian stage</span></h2>
+            <p className="lede" style={{ marginTop: 20 }}>In October 2025 teqball made its debut at the Asian Youth Games. Teqball Mumbai&apos;s Atharva Sakpal wore India&apos;s colours in Men&apos;s Singles, with club founder Vinit Jain serving as Team India coach.</p>
+            <div className="btn-row"><Btn href="/asian-youth-games" variant="light" arrow>Read the story</Btn></div>
+          </div>
+          <div className="grid grid-2">
+            <div className="card"><h3 style={{ fontSize: 64, marginBottom: 6 }}>9th</h3><p>Atharva Sakpal&apos;s finish in Men&apos;s Singles</p></div>
+            <div className="card"><h3 style={{ fontSize: 64, marginBottom: 6 }}>1st</h3><p>Time teqball featured at the Asian Youth Games</p></div>
+            <div className="card" style={{ gridColumn: "1 / -1" }}><h3 style={{ marginBottom: 6 }}>Team India coach</h3><p>Vinit Jain, Founder &amp; President, Teqball Mumbai</p></div>
+          </div>
         </div>
-        <p style={{ marginTop: 18 }}><TextLink href="/stories">Read more stories</TextLink></p>
-      </div>
+      </section>
 
-      <div className="closing-band">
-        <h2>Build the future of Indian teqball with us</h2>
-        <div className="cta-row"><Link className="btn btn-primary" href="/join">Join the Movement</Link></div>
-      </div>
+      <section className="section">
+        <div className="container">
+          <SectionHead eyebrow="Latest results" title={<>On the <span className="accent">podium</span></>} link="/achievements" linkLabel="All achievements" />
+          <div className="grid grid-3 reveal-group">
+            {LATEST.map((r, i) => <ResultCard key={i} r={r} />)}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--alt">
+        <div className="container split split--top">
+          <div>
+            <div className="eyebrow">Our journey</div>
+            <h2>From Mumbai <span className="accent">to the world</span></h2>
+            <p className="lede" style={{ marginTop: 20 }}>Seven years from a first international win to a national team coaching role, and a squad that has competed on three continents.</p>
+            <div className="btn-row"><Btn href="/about" variant="outline" arrow>The full journey</Btn></div>
+          </div>
+          <div className="timeline">
+            {JOURNEY.map(([y, t]) => <div className="tl" key={y}><div className="tl-year">{y}</div><div className="tl-body">{t}</div></div>)}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SectionHead eyebrow="Get involved" title={<>Find your <span className="accent">place</span> in the club</>} />
+          <div className="grid grid-3 reveal-group">
+            <Link href="/train" className="card card--hover card-link">
+              <div className="icon"><Users /></div>
+              <h3>Train with us</h3>
+              <p>Five programmes, from weekly community sessions for beginners to the daily elite squad.</p>
+              <span className="link-arrow">Find your programme<ArrowRight /></span>
+            </Link>
+            <Link href="/league" className="card card--hover card-link">
+              <div className="icon"><Trophy /></div>
+              <h3>Mumbai Teq League</h3>
+              <p>Seven seasons, 300+ athletes. Season {latestSeason.season} champions: {latestSeason.team}. Register interest for Season {latestSeason.season + 1}.</p>
+              <span className="link-arrow">Explore the league<ArrowRight /></span>
+            </Link>
+            <Link href="/sponsors" className="card card--hover card-link">
+              <div className="icon"><Handshake /></div>
+              <h3>Partner with us</h3>
+              <p>Athlete partnerships, jersey branding, league and event sponsorship, and grassroots programmes.</p>
+              <span className="link-arrow">Partnership options<ArrowRight /></span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--alt">
+        <div className="container">
+          <SectionHead eyebrow="Stories" title={<>Inside the <span className="accent">movement</span></>} link="/stories" linkLabel="More stories" />
+          <div className="grid grid-3 reveal-group">
+            {STORIES.slice(0, 3).map((s) => <StoryCard key={s.title} s={s} />)}
+          </div>
+        </div>
+      </section>
+
+      <CtaBand title="Build the future of Indian teqball with us" text="Play, train, compete, partner or host an event. However you want in, there's a path for you.">
+        <Btn href="/join" arrow>Join the movement</Btn>
+        <Btn href="/train" variant="ghost">View programmes</Btn>
+      </CtaBand>
     </>
   );
 }
