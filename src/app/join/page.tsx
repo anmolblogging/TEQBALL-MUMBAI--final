@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero, SectionHead } from "@/components/ui";
-import { ArrowRight, Ball, Bolt, Flag, Handshake, Building, Mic, Mail, Phone, WhatsApp, Instagram, Pin } from "@/components/icons";
+import { ArrowRight, Ball, Bolt, Handshake, Building, Mic, Trophy, Mail, Phone, WhatsApp, Instagram, Pin } from "@/components/icons";
 import { CLUB } from "@/data";
 
 export const metadata: Metadata = {
@@ -8,14 +8,20 @@ export const metadata: Metadata = {
   description: "Play, train, represent, partner, host an event or get in touch with Teqball Mumbai.",
 };
 
-const CARDS = [
-  { icon: <Ball />, h: "I want to play", p: "Join a beginner or community session. No experience needed.", cta: "Start playing", subject: "Community session enquiry" },
-  { icon: <Bolt />, h: "I want to train", p: "Apply to the development or elite programme.", cta: "Apply to train", subject: "Training programme application" },
-  { icon: <Flag />, h: "I want to represent", p: "Pursue the pathway toward national selection.", cta: "Register interest", subject: "National pathway interest" },
-  { icon: <Handshake />, h: "I want to partner", p: "Explore sponsorship and brand collaboration.", cta: "Become a partner", subject: "Partnership enquiry" },
+const CARDS: (Card & { icon: React.ReactNode; h: string; p: string; cta: string })[] = [
+  { icon: <Ball />, h: "I want to play", p: "Join a beginner or community session. No experience needed.", cta: "Start playing", form: "train" },
+  { icon: <Bolt />, h: "I want to train", p: "Apply to the development or elite programme.", cta: "Apply to train", form: "train" },
+  { icon: <Handshake />, h: "I want to partner", p: "Explore sponsorship and brand collaboration.", cta: "Become a partner", form: "partner" },
   { icon: <Building />, h: "I want to host an event", p: "Bring Teqball Mumbai to your venue or organisation.", cta: "Host an event", subject: "Event hosting enquiry" },
+  { icon: <Trophy />, h: "I want to play the league", p: "Register for the next season of the Mumbai Teq League.", cta: "Register for the league", form: "league" },
   { icon: <Mic />, h: "I am media", p: "Press, interviews and coverage enquiries.", cta: "Media enquiry", subject: "Media enquiry" },
 ];
+
+type Card = { form?: keyof typeof CLUB.forms; subject?: string };
+function cardLink(c: Card) {
+  if (c.form) return { href: CLUB.forms[c.form], target: "_blank", rel: "noopener noreferrer" };
+  return { href: `mailto:${CLUB.email}?subject=${encodeURIComponent(c.subject ?? "Enquiry")}` };
+}
 
 export default function JoinPage() {
   return (
@@ -25,7 +31,7 @@ export default function JoinPage() {
         <div className="container">
           <div className="grid grid-3 reveal-group">
             {CARDS.map((c) => (
-              <a key={c.h} className="card card--hover card-link" href={`mailto:${CLUB.email}?subject=${encodeURIComponent(c.subject)}`}>
+              <a key={c.h} className="card card--hover card-link" {...cardLink(c)}>
                 <div className="icon">{c.icon}</div>
                 <h3>{c.h}</h3>
                 <p>{c.p}</p>

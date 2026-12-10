@@ -4,7 +4,7 @@ import { StatBar, SectionHead, Btn, CtaBand, PlayerCard } from "@/components/ui"
 import ResultCard from "@/components/ResultCard";
 import StoryCard from "@/components/StoryCard";
 import { ArrowRight, Users, Trophy, Handshake } from "@/components/icons";
-import { getPerson, RECORDS, resultKind, LEAGUE_WINNERS, type Person } from "@/data";
+import { getPerson, RECORDS, resultKind, LEAGUE_WINNERS, NATIONAL_MEDALS, NATIONAL_MEDALS_TOTAL, type Person } from "@/data";
 import { STORIES } from "@/data/stories";
 
 const FEATURED = ["vinitjain", "shizakhan", "atharvasakpal", "glennwilliams"].map(getPerson).filter(Boolean) as Person[];
@@ -46,7 +46,7 @@ export default function Home() {
       </section>
 
       <StatBar stats={[
-        { n: "2021", l: "Founded by Vinit Jain in Mumbai" },
+        { n: String(NATIONAL_MEDALS_TOTAL), l: `National medals: ${NATIONAL_MEDALS.gold} gold, ${NATIONAL_MEDALS.silver} silver, ${NATIONAL_MEDALS.bronze} bronze` },
         { n: "7", l: "Mumbai Teq League seasons completed" },
         { n: "300+", l: "Athletes developed since founding" },
         { n: "12+", l: "International tours across three continents" },
@@ -57,11 +57,12 @@ export default function Home() {
           <div>
             <div className="eyebrow">Who we are</div>
             <h2>India&apos;s home of <span className="accent">high-performance</span> teqball</h2>
-            <p className="lede" style={{ marginTop: 20 }}>Founded by Vinit Jain in 2021, Teqball Mumbai runs a complete ecosystem around the football-based table sport now on the programme at major multi-sport games across Asia.</p>
+            <p className="lede" style={{ marginTop: 20 }}>Founded by Vinit Jain in 2021, Teqball Mumbai is a high-performance teqball club and athlete-development ecosystem in Andheri, Mumbai, built around a football-based table sport that is now a medal sport at the Asian Games, the Asian Indoor and Martial Arts Games and the Asian Beach Games.</p>
             <ul className="checklist" style={{ marginTop: 28 }}>
               <li><b>An athlete pathway</b> from first touch to national selection</li>
               <li><b>The Mumbai Teq League</b>, the city&apos;s season-long competition</li>
               <li><b>National champions</b> in singles, doubles, mixed, youth and sub-junior</li>
+              <li><b>A medal sport in Asia:</b> Asian Games, Asian Indoor and Martial Arts Games, Asian Beach Games</li>
             </ul>
             <div className="btn-row"><Btn href="/about" variant="outline" arrow>Our story</Btn></div>
           </div>

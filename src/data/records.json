@@ -1,6 +1,116 @@
 [
   {
     "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Vinit Jain",
+    "result": "1st in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Libin Valiyavila",
+    "result": "2nd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Dhruv Choudhary",
+    "result": "3rd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Chirag Das",
+    "result": "3rd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Doubles",
+    "athlete": "Vinit Jain / Dev Panchal",
+    "result": "1st in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Doubles",
+    "athlete": "Glenn Williams / Libin Valiyavila",
+    "result": "2nd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Doubles",
+    "athlete": "Pratham Kedia / Chirag Das",
+    "result": "3rd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Mixed Doubles",
+    "athlete": "Glenn Williams / Shiza Khan",
+    "result": "2nd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Mixed Doubles",
+    "athlete": "Vinit Boliya / Disha Wankhede",
+    "result": "3rd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Women's Doubles",
+    "athlete": "Shiza Khan / Disha Wankhede",
+    "result": "2nd in qualifiers",
+    "type": "trial",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2026,
     "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
@@ -675,6 +785,17 @@
     "event": "Senior National Teqball Championship",
     "location": "Erode",
     "date": "2022",
+    "discipline": "Men's Singles",
+    "athlete": "Vinit Jain",
+    "result": "Gold",
+    "type": "national",
+    "source": "Club update, Dec 2026"
+  },
+  {
+    "year": 2022,
+    "event": "Senior National Teqball Championship",
+    "location": "Erode",
+    "date": "2022",
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Gold",
@@ -911,6 +1032,17 @@
     "result": "Rank 5 (Won India's first-ever international Teqball match)",
     "type": "international",
     "source": "Teqball Mumbai brochure archive"
+  },
+  {
+    "year": 2019,
+    "event": "1st Asian-Pacific Teqball Cup",
+    "location": "China",
+    "date": "2019",
+    "discipline": "Men's Doubles",
+    "athlete": "Vinit Jain",
+    "result": "Rank 7",
+    "type": "international",
+    "source": "Club update, Dec 2026"
   },
   {
     "year": 2019,

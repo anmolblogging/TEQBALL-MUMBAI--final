@@ -33,7 +33,7 @@ export default function TrainPage() {
                   <div><dt>Frequency</dt><dd>{p.freq}</dd></div>
                   <div><dt>Selection</dt><dd>{p.sel}</dd></div>
                 </dl>
-                <Btn href={`mailto:${CLUB.email}?subject=${encodeURIComponent(p.subject)}`} variant={p.featured ? "light" : "outline"} arrow>{p.cta}</Btn>
+                <Btn href={CLUB.forms.train} variant={p.featured ? "light" : "outline"} arrow>{p.cta}</Btn>
               </div>
             ))}
             <div className="card program" style={{ background: "var(--red)", borderColor: "var(--red)", color: "#fff" }}>
@@ -45,8 +45,9 @@ export default function TrainPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Where every journey starts" text="See how our six-stage pathway takes athletes from first touch to the international stage.">
-        <Btn href="/road-to-the-world" arrow>The pathway</Btn>
+      <CtaBand title="Ready for your first session?" text="Fill in the Train With Us form and a coach will get back to you with the right programme, timings and next steps.">
+        <Btn href={CLUB.forms.train} arrow>Fill the training form</Btn>
+        <Btn href="/road-to-the-world" variant="ghost">The pathway</Btn>
       </CtaBand>
     </>
   );

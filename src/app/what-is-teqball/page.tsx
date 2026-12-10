@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { PageHero, SectionHead, CtaBand, Btn } from "@/components/ui";
 import RulesToggle from "@/components/RulesToggle";
-import { Ball, Users, Star } from "@/components/icons";
+import { Ball, Users, Star, Trophy } from "@/components/icons";
+import { MEDAL_GAMES, CLUB } from "@/data";
 
 export const metadata: Metadata = {
-  title: "What is Teqball",
-  description: "Teqball is a football-based sport played on a curved table. How it's played, the table, the rules and its history.",
+  title: "What Is Teqball? Learn About the Football-Based Table Sport",
+  description: "Teqball is a fast-paced football-based sport played on a specially curved table. Learn how singles and doubles work, the basic rules and how to get started.",
 };
 
 export default function SportPage() {
@@ -15,6 +16,7 @@ export default function SportPage() {
 
       <section className="section">
         <div className="container">
+          <p className="lede" style={{ maxWidth: 900, marginBottom: 40 }}>Teqball is a football-based sport played on a specially designed, curved table. It can be played in singles (one versus one) or doubles (two versus two), using a football and permitted body parts such as the feet, legs, head and chest. Players cannot use their hands or arms. The aim is to return the ball onto the opponent&apos;s side of the table while following the rules on touches, service and court positioning. Teqball combines ball control, coordination, timing, agility and tactical decision-making, and is played recreationally as well as competitively around the world.</p>
           <div className="grid grid-3 reveal-group">
             <div className="card"><div className="icon"><Ball /></div><h3>How you play</h3><p>Two players or pairs use football touches (no hands) to return the ball across a curved table, scoring points like table tennis.</p></div>
             <div className="card"><div className="icon"><Star /></div><h3>Why footballers play it</h3><p>Ball control, first touch, coordination, concentration and decision-making: the technical core of the game, trained in a small space.</p></div>
@@ -38,6 +40,17 @@ export default function SportPage() {
         </div>
       </section>
 
+      <section className="section section--alt">
+        <div className="container">
+          <SectionHead eyebrow="A medal sport in Asia" title={<>On the programme at Asia&apos;s <span className="accent">biggest games</span></>} lede="Teqball is a medal sport at multi-sport games organised by the Olympic Council of Asia, giving Indian athletes a real route to compete for medals on the Asian stage." />
+          <div className="grid grid-3 reveal-group">
+            {MEDAL_GAMES.map((g) => (
+              <div className="card" key={g.name}><div className="icon"><Trophy /></div><h3>{g.name}</h3><p>{g.desc}</p></div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section">
         <div className="container split split--top">
           <div>
@@ -50,7 +63,7 @@ export default function SportPage() {
             <div className="tl"><div className="tl-year">2018</div><div className="tl-body">Recognised by the <b>Olympic Council of Asia</b>.</div></div>
             <div className="tl"><div className="tl-year">2019</div><div className="tl-body">Recognised by the <b>Association of National Olympic Committees of Africa</b>.</div></div>
             <div className="tl"><div className="tl-year">2020</div><div className="tl-body">Full member of the <b>Global Association of International Sports Federations</b>.</div></div>
-            <div className="tl"><div className="tl-year">2025</div><div className="tl-body">Debut at the <b>Asian Youth Games</b>, after appearances at the Asian Beach Games and European Games. The sport is now pursuing full Olympic recognition.</div></div>
+            <div className="tl"><div className="tl-year">2025</div><div className="tl-body">Debut at the <b>Asian Youth Games</b>. Teqball is a medal sport at the <b>Asian Games</b>, <b>Asian Indoor and Martial Arts Games</b> and <b>Asian Beach Games</b>, and is pursuing full Olympic recognition.</div></div>
           </div>
         </div>
       </section>
@@ -63,7 +76,7 @@ export default function SportPage() {
       </section>
 
       <CtaBand title="Try it for yourself" text="Community sessions are open to all ages and levels. No experience needed.">
-        <Btn href="/train" arrow>Book a session</Btn>
+        <Btn href={CLUB.forms.train} arrow>Book a session</Btn>
       </CtaBand>
     </>
   );

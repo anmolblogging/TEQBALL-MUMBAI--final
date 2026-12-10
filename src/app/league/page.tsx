@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { PageHero, StatBar, SectionHead, CtaBand, Btn } from "@/components/ui";
-import { LEAGUE_WINNERS, personHref } from "@/data";
+import { LEAGUE_WINNERS, personHref, CLUB } from "@/data";
 import { Trophy } from "@/components/icons";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Mumbai Teq League",
-  description: "The Mumbai Teq League: seven seasons, 300+ athletes, and the city competition where the Teqball Mumbai roster is built.",
+  title: "Mumbai Teq League | Competitive Teqball League in Mumbai",
+  description: "Explore the Mumbai Teq League, a three-month athlete-development competition featuring Mumbai's top teqball players, franchise teams and emerging talent.",
 };
 
 export default function LeaguePage() {
@@ -15,7 +15,7 @@ export default function LeaguePage() {
   const [topTeam, topCount] = Object.entries(titles).sort((a, b) => b[1] - a[1])[0];
   return (
     <>
-      <PageHero crumb="Mumbai Teq League" title="Mumbai Teq League" sub="A season-long city competition for players of every level, and the place where the club's roster is built." />
+      <PageHero crumb="Mumbai Teq League" title="Mumbai Teq League" sub="Seven seasons completed. 300+ athletes involved. One city. One league. A platform to compete and grow." />
       <StatBar stats={[
         { n: String(LEAGUE_WINNERS.length), l: "Seasons completed" },
         { n: "300+", l: "Athletes, all-time" },
@@ -24,18 +24,24 @@ export default function LeaguePage() {
       ]} />
 
       <section className="section">
-        <div className="container split">
+        <div className="container split split--top">
           <div>
             <div className="eyebrow">The league</div>
             <h2>Where Mumbai <span className="accent">competes</span></h2>
-            <p className="lede" style={{ marginTop: 20 }}>The Mumbai Teq League gives players of every level a competitive, season-long stage, feeding directly into Teqball Mumbai&apos;s wider athlete pathway.</p>
-            <p className="lede">Across seven seasons, more than 300 athletes from across the city have taken part. Season 7 concluded with 48 players.</p>
-            <div className="btn-row"><Btn href="/join" arrow>Register interest for Season {LEAGUE_WINNERS.length + 1}</Btn></div>
+            <p className="lede" style={{ marginTop: 20 }}>The Mumbai Teq League is Teqball Mumbai&apos;s flagship athlete-development and competitive league programme. Built to give players a serious platform to train, perform and compete, it brings together some of the strongest teqball talent in Mumbai, alongside promising athletes looking to prove themselves.</p>
+            <p className="lede">Across seven completed seasons, the league has welcomed more than 300 athletes. Each season runs for approximately three months and is built around team competition, player development and the pursuit of the title. A typical season features six to eight franchise owners or teams and 45 to 55 players. Season 7 concluded with 48 players.</p>
+            <p className="lede">The league is highly competitive. Mumbai&apos;s leading players take part, including athletes who have represented or competed for India, and players gain match experience, tactical understanding and consistency under pressure in front of the wider teqball community.</p>
+            <div className="btn-row"><Btn href={CLUB.forms.league} arrow>Register for Season {LEAGUE_WINNERS.length + 1}</Btn></div>
           </div>
-          <div className="grid">
-            <div className="card"><div className="eyebrow" style={{ marginBottom: 8 }}>Title sponsor</div><h3 style={{ margin: 0 }}>Max Protein</h3></div>
-            <div className="card"><div className="eyebrow" style={{ marginBottom: 8 }}>Kit partner</div><h3 style={{ margin: 0 }}>Royal Sports</h3></div>
-            <div className="card"><div className="eyebrow" style={{ marginBottom: 8 }}>Recovery partner</div><h3 style={{ margin: 0 }}>Upurfit</h3></div>
+          <div className="keyfacts reveal-group" style={{ gridTemplateColumns: "repeat(2, minmax(0, 1fr))" }}>
+            <div><div className="k">Seasons</div><div className="v">7</div><div className="s">Seasons completed</div></div>
+            <div><div className="k">Athletes</div><div className="v">300+</div><div className="s">Across all seasons</div></div>
+            <div><div className="k">Season 7</div><div className="v">48</div><div className="s">Players</div></div>
+            <div><div className="k">Duration</div><div className="v">~3 months</div><div className="s">Typical season</div></div>
+            <div><div className="k">Teams</div><div className="v">6–8</div><div className="s">Franchise teams / owners</div></div>
+            <div><div className="k">Players</div><div className="v">45–55</div><div className="s">Typical player range</div></div>
+            <div><div className="k">Talent</div><div className="v">Elite</div><div className="s">Mumbai&apos;s best players</div></div>
+            <div><div className="k">Format</div><div className="v">Development</div><div className="s">League format</div></div>
           </div>
         </div>
       </section>
@@ -60,8 +66,8 @@ export default function LeaguePage() {
         </div>
       </section>
 
-      <CtaBand title={`Play in Season ${LEAGUE_WINNERS.length + 1}`} text="Open to players of every level. Register your interest and we'll be in touch when registrations open.">
-        <Btn href="/join" arrow>Register interest</Btn>
+      <CtaBand title={`Play in Season ${LEAGUE_WINNERS.length + 1}`} text="More than a tournament: the league connects training with real competition and helps identify emerging talent. Register now and we'll be in touch.">
+        <Btn href={CLUB.forms.league} arrow>Register for the league</Btn>
       </CtaBand>
     </>
   );

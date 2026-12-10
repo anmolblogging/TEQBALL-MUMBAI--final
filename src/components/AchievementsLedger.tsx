@@ -4,7 +4,7 @@ import Link from "next/link";
 import { RECORDS, resultKind, personHref } from "@/data";
 import { ResultBadge } from "./ui";
 
-const TYPES: [string, string][] = [["all", "All"], ["national", "National"], ["international", "International"], ["ayg", "Asian Youth Games"], ["trial", "Selection trials"]];
+const TYPES: [string, string][] = [["all", "All"], ["national", "National"], ["international", "International"], ["ayg", "Asian Youth Games"], ["trial", "Trials & qualifiers"]];
 const years = [...new Set(RECORDS.map((r) => r.year))].sort((a, b) => b - a);
 
 function Athletes({ names }: { names: string }) {
