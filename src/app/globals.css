@@ -852,3 +852,92 @@ table.data a:hover, .champ .cap a:hover { color: var(--red); }
 .facts--wide dt { color: var(--ink); }
 @media (max-width: 1100px) { .brand-wall { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .brand-wall { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .brand-tile img { inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); } }
+
+/* =====================================================================
+   Clean & professional pass (client feedback, Dec 2026)
+   Calmer layout: no decorative diagonals, quieter type, red used only
+   as an accent. Everything below overrides earlier rules.
+   ===================================================================== */
+
+/* 1. Remove decorative diagonal slabs and corner triangles */
+.brand::after, .hero::before, .page-hero::after, .section--dark::before, .split-media::after,
+.profile-hero::after, .cta-band::after, .partner-tile::after, .story-media.graphic::before,
+.founder-photo::after, .quote::after, .player-visual::before, .hero-figure .frame::after,
+.feature-photo::after, .card::before { display: none; }
+
+/* 2. Header: solid black bar, white nav, thin red underline for the active item */
+.site-header { border-bottom: 1px solid rgba(255,255,255,0.08); }
+.nav-trigger { font-size: 15px; letter-spacing: 0.06em; color: rgba(255,255,255,0.86); }
+.nav-trigger:hover, .nav-trigger.active { color: #fff; }
+.nav-trigger::after { height: 2px; bottom: 18px; background: var(--red); }
+.header-actions .btn--primary { background: var(--red); border-color: var(--red); color: #fff; }
+.header-actions .btn--primary:hover { background: #fff; border-color: #fff; color: #000; }
+.nav-panel { border-top: 2px solid var(--red); }
+
+/* 3. Typography: lighter display weight, smaller sizes, single accent colour */
+h1, h2 { font-weight: 700; letter-spacing: 0.01em; }
+h1 { line-height: 0.95; }
+h2 { font-size: clamp(32px, 3.4vw, 50px); line-height: 1; }
+.hero h1 { font-size: clamp(44px, 5.2vw, 78px); }
+.page-hero h1 { font-size: clamp(42px, 5.2vw, 76px); }
+h2 .accent { color: inherit; }
+/* Card-level headings in the body font, sentence case: reads calmer */
+h3, h4 { font-family: var(--font-body), system-ui, sans-serif; text-transform: none; letter-spacing: -0.01em; line-height: 1.25; font-weight: 700; }
+h3 { font-size: 21px; }
+h4 { font-size: 17px; }
+.partner-tile h3 { font-size: 26px; margin-top: 18px; }
+.prose h3 { font-size: 24px; }
+.cta-band h2 { font-size: clamp(30px, 3vw, 44px); }
+
+/* Eyebrows: small, plain label */
+.eyebrow { font-family: var(--font-body), system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; gap: 0; margin-bottom: 14px; }
+.eyebrow::before { display: none; }
+.eyebrow-chip { font-family: var(--font-body), system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; background: transparent; color: var(--red); padding: 0; margin-bottom: 22px; }
+.eyebrow-chip i { display: none; }
+.crumbs { font-family: var(--font-body), system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; }
+
+/* 4. Buttons and links: smaller, quieter */
+.btn { height: 48px; padding: 0 24px; font-family: var(--font-body), system-ui, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.04em; gap: 10px; }
+.btn svg { width: 16px; height: 16px; }
+.btn--sm { height: 40px; padding: 0 18px; font-size: 13px; }
+.link-arrow { font-family: var(--font-body), system-ui, sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; text-transform: none; border-bottom: 0; padding-bottom: 0; color: var(--red); }
+.link-arrow svg { width: 15px; height: 15px; }
+
+/* 5. Surfaces: flat, light borders, no heavy shadows */
+.stat-bar-inner { border-top: 0; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(11,12,15,0.06); }
+.stat .n { font-weight: 700; font-size: 52px; }
+.stat .l { font-size: 12px; font-weight: 500; letter-spacing: 0.05em; }
+.card { border-color: var(--line); }
+.card--hover:hover { border-color: var(--line-strong); box-shadow: 0 12px 28px rgba(11,12,15,0.07); }
+.card .icon { width: 46px; height: 46px; clip-path: none; background: rgba(227,27,48,0.08); color: var(--red); margin-bottom: 22px; }
+.card .icon svg { width: 22px; height: 22px; }
+.checklist li::before { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e31b30' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L19 8'/%3E%3C/svg%3E") center / 18px no-repeat; }
+.result-card::before { width: 3px; }
+.hero-figure .frame { box-shadow: 0 18px 40px rgba(11,12,15,0.12); }
+.hero-figure figcaption { box-shadow: none; border-left-width: 2px; padding: 10px 14px; font-size: 13px; }
+.split-media .media-badge { font-size: 15px; }
+
+/* Timeline: small dots instead of diamonds */
+.tl::after { width: 10px; height: 10px; left: 138px; top: 9px; border-radius: 50%; transform: none; }
+.tl-year { font-weight: 700; }
+@media (max-width: 760px) { .tl::after { left: 1px; } }
+
+/* 6. Athlete cards: ink panel with a clean monogram, no red slab */
+.player-visual { background: linear-gradient(160deg, #23262d 0%, #121317 100%); }
+.player-visual .mono::after { height: 3px; width: 32px; background: var(--red); }
+.profile-plate .mono::after { height: 4px; }
+
+/* 7. Call-to-action band: solid ink panel */
+.cta-band { background: var(--ink); }
+.cta-band .btn--primary { background: var(--red); border-color: var(--red); color: #fff; }
+.cta-band .btn--primary:hover { background: #fff; border-color: #fff; color: #000; }
+
+/* 8. Pull quote: light panel with a red rule */
+.quote { background: var(--bg-alt); border-left: 4px solid var(--red); }
+.quote p { color: var(--ink); font-size: clamp(24px, 2.2vw, 32px); font-weight: 700; line-height: 1.15; }
+.quote::before { color: rgba(227,27,48,0.18); }
+
+/* 9. Section spacing: a little more air */
+.section { padding: 104px 0; }
+.page-hero .container { padding-top: 80px; padding-bottom: 76px; }
+.page-hero .sub { color: var(--text-2); }
