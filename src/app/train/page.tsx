@@ -36,11 +36,11 @@ export default function TrainPage() {
                 <Btn href={CLUB.forms.train} variant={p.featured ? "light" : "outline"} arrow>{p.cta}</Btn>
               </div>
             ))}
-            <div className="card program" style={{ background: "var(--red)", borderColor: "var(--red)", color: "#fff" }}>
-              <div className="level" style={{ color: "#fff", opacity: 0.85 }}>Not sure?</div>
-              <h3 style={{ color: "#fff" }}>Talk to a coach</h3>
-              <p style={{ color: "rgba(255,255,255,0.88)" }}>Tell us your age, experience and goals, and we&apos;ll point you to the right programme.</p>
-              <div style={{ marginTop: "auto", paddingTop: 24 }}><Btn href={CLUB.phoneHref} variant="light" arrow>Call {CLUB.phone}</Btn></div>
+            <div className="card program" style={{ background: "var(--bg-alt)" }}>
+              <div className="level">Not sure?</div>
+              <h3>Talk to a coach</h3>
+              <p>Tell us your age, experience and goals, and we&apos;ll point you to the right programme.</p>
+              <div style={{ marginTop: "auto", paddingTop: 24 }}><Btn href={CLUB.phoneHref} arrow>Call {CLUB.phone}</Btn></div>
             </div>
           </div>
         </div>

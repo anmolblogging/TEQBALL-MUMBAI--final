@@ -73,16 +73,31 @@ export function StatBar({ stats }: { stats: { n: string; l: string }[] }) {
   );
 }
 
+const CTA_LINKS = [
+  { href: "/train", t: "Train with us", d: "Five programmes, beginner to elite" },
+  { href: "/league", t: "Play the Mumbai Teq League", d: "Register for the next season" },
+  { href: "/sponsors", t: "Partner with the club", d: "Athletes, league and events" },
+];
+
 export function CtaBand({ title, text, children }: { title: React.ReactNode; text?: string; children: React.ReactNode }) {
   return (
-    <section className="section section--tight">
+    <section className="cta-section">
       <div className="container">
         <div className="cta-band">
-          <div>
+          <Image className="cta-bg" src="/images/nationals-nashik-2025.jpg" alt="" fill sizes="(max-width: 1240px) 100vw, 1240px" aria-hidden />
+          <div className="cta-main">
+            <div className="eyebrow">Join the movement</div>
             <h2>{title}</h2>
             {text && <p>{text}</p>}
+            <div className="btn-row">{children}</div>
           </div>
-          <div className="btn-row">{children}</div>
+          <ul className="cta-links">
+            {CTA_LINKS.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href}><span><b>{l.t}</b><small>{l.d}</small></span><ArrowRight /></Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

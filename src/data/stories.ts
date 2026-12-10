@@ -41,7 +41,7 @@ export const STORIES: Story[] = [
   {
     cat: "Athlete pathway",
     title: "The road to the world, in six stages",
-    teaser: "Discover, develop, compete, perform, represent, inspire: the development model behind every Teqball Mumbai athlete.",
+    teaser: "Train, qualify, compete, go global, reach the Asian and world stage, and inspire the next generation: the pathway behind every Teqball Mumbai athlete.",
     href: "/road-to-the-world",
     graphic: { big: "06", small: "Stages" },
   },

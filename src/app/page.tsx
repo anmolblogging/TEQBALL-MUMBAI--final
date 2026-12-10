@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { StatBar, SectionHead, Btn, CtaBand, PlayerCard } from "@/components/ui";
-import ResultCard from "@/components/ResultCard";
+import ResultsList from "@/components/ResultsList";
 import StoryCard from "@/components/StoryCard";
 import { ArrowRight, Users, Trophy, Handshake } from "@/components/icons";
 import { getPerson, RECORDS, resultKind, LEAGUE_WINNERS, NATIONAL_MEDALS, NATIONAL_MEDALS_TOTAL, type Person } from "@/data";
@@ -82,42 +82,39 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section section--dark">
-        <div className="container split">
-          <div>
-            <div className="eyebrow">Asian Youth Games · Bahrain 2025</div>
-            <h2>From our club to the <span className="accent">Asian stage</span></h2>
-            <p className="lede" style={{ marginTop: 20 }}>In October 2025 teqball made its debut at the Asian Youth Games. Teqball Mumbai&apos;s Atharva Sakpal wore India&apos;s colours in Men&apos;s Singles, with club founder Vinit Jain serving as Team India coach.</p>
-            <div className="btn-row"><Btn href="/asian-youth-games" variant="light" arrow>Read the story</Btn></div>
+      <section className="feature-band">
+        <div className="container">
+          <div className="feature-top">
+            <div>
+              <div className="eyebrow">Asian Youth Games · Bahrain 2025</div>
+              <h2>From our club to the Asian stage</h2>
+            </div>
+            <div>
+              <p>In October 2025 teqball made its debut at the Asian Youth Games. Teqball Mumbai&apos;s Atharva Sakpal wore India&apos;s colours in Men&apos;s Singles, with club founder Vinit Jain serving as Team India coach.</p>
+              <Link href="/asian-youth-games" className="feature-link">Read the story<ArrowRight /></Link>
+            </div>
           </div>
-          <div className="grid grid-2">
-            <div className="card"><h3 style={{ fontSize: 64, marginBottom: 6 }}>9th</h3><p>Atharva Sakpal&apos;s finish in Men&apos;s Singles</p></div>
-            <div className="card"><h3 style={{ fontSize: 64, marginBottom: 6 }}>1st</h3><p>Time teqball featured at the Asian Youth Games</p></div>
-            <div className="card" style={{ gridColumn: "1 / -1" }}><h3 style={{ marginBottom: 6 }}>Team India coach</h3><p>Vinit Jain, Founder &amp; President, Teqball Mumbai</p></div>
-          </div>
+          <dl className="feature-stats">
+            <div><dt>9th</dt><dd>Atharva Sakpal&apos;s finish in Men&apos;s Singles</dd></div>
+            <div><dt>1st</dt><dd>Time teqball featured at the Asian Youth Games</dd></div>
+            <div><dt>Coach</dt><dd>Vinit Jain led Team India as head coach</dd></div>
+          </dl>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Latest results" title={<>On the <span className="accent">podium</span></>} link="/achievements" linkLabel="All achievements" />
-          <div className="grid grid-3 reveal-group">
-            {LATEST.map((r, i) => <ResultCard key={i} r={r} />)}
-          </div>
+          <ResultsList records={LATEST} />
         </div>
       </section>
 
       <section className="section section--alt">
-        <div className="container split split--top">
-          <div>
-            <div className="eyebrow">Our journey</div>
-            <h2>From Mumbai <span className="accent">to the world</span></h2>
-            <p className="lede" style={{ marginTop: 20 }}>Seven years from a first international win to a national team coaching role, and a squad that has competed on three continents.</p>
-            <div className="btn-row"><Btn href="/about" variant="outline" arrow>The full journey</Btn></div>
-          </div>
-          <div className="timeline">
-            {JOURNEY.map(([y, t]) => <div className="tl" key={y}><div className="tl-year">{y}</div><div className="tl-body">{t}</div></div>)}
-          </div>
+        <div className="container">
+          <SectionHead eyebrow="Our journey" title="From Mumbai to the world" lede="Seven years from a first international win to a national team coaching role, and a squad that has competed on three continents." link="/about" linkLabel="The full journey" />
+          <ol className="journey-track">
+            {JOURNEY.map(([y, t]) => <li key={y}><span className="jt-year">{y}</span><span className="jt-dot" aria-hidden /><p>{t}</p></li>)}
+          </ol>
         </div>
       </section>
 
