@@ -69,6 +69,7 @@ export default function Footer() {
         <div className="container">
           <span>© {new Date().getFullYear()} Teqball Mumbai. All rights reserved.</span>
           <span>From Mumbai. For India. Built for the world.</span>
+          <span className="footer-credit">Developed by <a href="https://kolacommunications.com" target="_blank" rel="noopener">Kola Communications</a></span>
         </div>
       </div>
     </footer>

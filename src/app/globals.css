@@ -1096,3 +1096,39 @@ table.data th { background: var(--bg-alt); color: var(--muted); font-family: var
 .program .level { font-family: var(--font-body), system-ui, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; }
 .program.featured::after { font-family: var(--font-body), system-ui, sans-serif; font-size: 11px; font-weight: 600; }
 .pill { font-family: var(--font-body), system-ui, sans-serif; font-weight: 600; font-size: 10.5px; letter-spacing: 0.08em; }
+
+/* ===== v4: textured dark sections, footer credit ===== */
+/* Feature band ("From our club to the Asian stage"): squad photo, red glow, crest watermark */
+.feature-band { position: relative; overflow: hidden; isolation: isolate;
+  background:
+    radial-gradient(ellipse 60% 80% at 100% 0%, rgba(227,27,48,0.28), transparent 60%),
+    linear-gradient(100deg, rgba(11,12,15,0.97) 0%, rgba(11,12,15,0.9) 45%, rgba(11,12,15,0.78) 100%),
+    url("/images/nationals-nashik-2025.jpg") center 35% / cover no-repeat,
+    var(--ink); }
+.feature-band::before { content: ""; position: absolute; z-index: -1; right: -60px; bottom: -90px; width: 460px; height: 460px;
+  background: url("/images/crest.png") center / contain no-repeat; opacity: 0.07; filter: grayscale(1) brightness(2); }
+.feature-band::after { content: ""; position: absolute; z-index: -1; inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 56px 56px; mask-image: linear-gradient(90deg, transparent, #000 60%); -webkit-mask-image: linear-gradient(90deg, transparent, #000 60%); }
+.feature-band .container { position: relative; z-index: 1; }
+.feature-stats { border-top-color: rgba(255,255,255,0.18); }
+
+/* CTA: photo more visible, red glow, crest watermark */
+.cta-band .cta-bg { opacity: 0.5; }
+.cta-band::before { background:
+  radial-gradient(ellipse 55% 90% at 0% 100%, rgba(227,27,48,0.32), transparent 65%),
+  linear-gradient(90deg, rgba(11,12,15,0.95) 0%, rgba(11,12,15,0.8) 50%, rgba(11,12,15,0.62) 100%); }
+.cta-band::after { content: ""; display: block; position: absolute; z-index: 1; clip-path: none; top: auto; left: auto; right: -50px; bottom: -70px; width: 320px; height: 320px;
+  background: url("/images/crest.png") center / contain no-repeat; opacity: 0.08; filter: grayscale(1) brightness(2); }
+
+/* Footer: soft glow + crest watermark, developer credit */
+.site-footer { overflow: hidden; isolation: isolate;
+  background: radial-gradient(ellipse 50% 70% at 0% 0%, rgba(227,27,48,0.16), transparent 60%), var(--ink); }
+.site-footer::before { content: ""; position: absolute; z-index: -1; right: -80px; top: 40px; width: 420px; height: 420px;
+  background: url("/images/crest.png") center / contain no-repeat; opacity: 0.05; filter: grayscale(1) brightness(2); }
+.footer-credit a { color: #fff; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,0.35); }
+.footer-credit a:hover { color: var(--red); text-decoration-color: var(--red); }
+
+/* Header/footer crest: sharper rendering of the high-res logo */
+.brand-crest { image-rendering: auto; }
+@media (max-width: 640px) { .feature-band::before, .cta-band::after, .site-footer::before { width: 240px; height: 240px; } }
