@@ -9,12 +9,12 @@ export const metadata: Metadata = {
 };
 
 const MISSION = [
-  { icon: <Target />, t: "Coaching and training", d: "A structured environment for beginners and competitive players to develop technique, ball control, movement, fitness, tactics and match awareness." },
-  { icon: <Users />, t: "Athlete development", d: "Identifying committed and talented players, supporting their progression and helping them prepare for higher levels of competition." },
-  { icon: <Trophy />, t: "League and competition", d: "Organising the Mumbai Teq League, giving athletes regular match experience, team-based competition and a platform to perform." },
-  { icon: <Globe />, t: "National and international pathway", d: "Helping athletes work towards the standards required for national competition and potential international selection, subject to eligibility, qualification and selection rules." },
-  { icon: <School />, t: "Grassroots and community growth", d: "Introducing teqball through schools, colleges, workshops and community initiatives to widen access and build awareness." },
-  { icon: <Handshake />, t: "Partnerships and ecosystem", d: "Working with sporting organisations, schools, teams and commercial partners to support participation, training and the long-term development of teqball." },
+  { Icon: Target, t: "Coaching and training", d: "A structured environment for beginners and competitive players to develop technique, ball control, movement, fitness, tactics and match awareness." },
+  { Icon: Users, t: "Athlete development", d: "Identifying committed and talented players, supporting their progression and helping them prepare for higher levels of competition." },
+  { Icon: Trophy, t: "League and competition", d: "Organising the Mumbai Teq League, giving athletes regular match experience, team-based competition and a platform to perform." },
+  { Icon: Globe, t: "National and international pathway", d: "Helping athletes work towards the standards required for national competition and potential international selection, subject to eligibility, qualification and selection rules." },
+  { Icon: School, t: "Grassroots and community growth", d: "Introducing teqball through schools, colleges, workshops and community initiatives to widen access and build awareness." },
+  { Icon: Handshake, t: "Partnerships and ecosystem", d: "Working with sporting organisations, schools, teams and commercial partners to support participation, training and the long-term development of teqball." },
 ];
 
 const BUILT = [
@@ -90,22 +90,24 @@ export default function AboutPage() {
           <SectionHead eyebrow="What we do" title={<>Where Teqball Mumbai <span className="accent">stands</span></>} lede="Teqball Mumbai has grown from a club founded in 2021 into an established teqball training, competition and athlete-development platform in Mumbai, connecting grassroots participation with high-performance sport." />
           <div className="grid grid-3 reveal-group">
             {MISSION.map((m) => (
-              <div className="card" key={m.t}><div className="icon">{m.icon}</div><h3>{m.t}</h3><p>{m.d}</p></div>
+              <div className="card card--hover card--bgicon" key={m.t}><m.Icon className="card-bg-icon" /><h3>{m.t}</h3><p>{m.d}</p></div>
             ))}
           </div>
         </div>
       </section>
 
       <section className="section section--dark">
-        <div className="container split split--top">
-          <div>
-            <div className="eyebrow">Vision for India</div>
-            <h2>Discover talent. Develop champions. <span className="accent">Represent India.</span></h2>
-            <p className="lede" style={{ marginTop: 20 }}>Our mission is to discover talent, develop athletes and create meaningful opportunities to represent Mumbai and India. Our next stage is to strengthen our coaching and operating team, expand access through additional training hubs, build sustainable partnerships and widen the pathway for athletes across Mumbai and, over time, other parts of India.</p>
+        <div className="container">
+          <div className="section-head vision-head">
+            <div>
+              <div className="eyebrow">Vision for India</div>
+              <h2>Discover talent. Develop champions. <span className="accent">Represent India.</span></h2>
+            </div>
+            <p className="lede">Our mission is to discover talent, develop athletes and create meaningful opportunities to represent Mumbai and India. Our next stage is to strengthen our coaching and operating team, expand access through additional training hubs, build sustainable partnerships and widen the pathway for athletes across Mumbai and, over time, other parts of India.</p>
           </div>
-          <ul className="checklist">
-            {VISION.map((v) => <li key={v}><b>{v}</b></li>)}
-          </ul>
+          <ol className="vision-grid reveal-group">
+            {VISION.map((v, i) => <li key={v}><span className="vision-num" aria-hidden>{String(i + 1).padStart(2, "0")}</span><b>{v}</b></li>)}
+          </ol>
         </div>
       </section>
 

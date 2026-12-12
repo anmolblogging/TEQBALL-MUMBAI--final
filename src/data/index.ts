@@ -99,8 +99,8 @@ export const MEDAL_GAMES = [
 
 /** Official / programme partners. */
 export const PARTNERS = [
-  { name: "Royal Sports", role: "Kit partner", desc: "Supporting the club and its athletes with team kit and sporting apparel." },
-  { name: "RiteBite Max Protein", role: "Protein partner", desc: "Supporting the club's athlete and performance-focused initiatives." },
+  { name: "Royal Sports", role: "Kit partner", logo: "/images/brands/royalsports.png", desc: "Supporting the club and its athletes with team kit and sporting apparel." },
+  { name: "RiteBite Max Protein", role: "Protein partner", logo: "/images/brands/maxprotein.png", desc: "Supporting the club's athlete and performance-focused initiatives." },
   { name: "hydRo365", role: "Hydration partner", desc: "Supporting hydration and athlete well-being across training and sporting activities." },
   { name: "SoleD India", role: "Court-grip accessory partner", desc: "Supporting athletes with court-grip accessories designed to help them stay confident and secure during play." },
 ];

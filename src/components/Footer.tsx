@@ -10,7 +10,14 @@ export function PartnerStrip() {
         <span className="label">Club partners</span>
         <div className="partner-logos">
           {PARTNERS.map((p) => (
-            <Link href="/sponsors" className="partner-logo" key={p.name}><b>{p.name}</b><span>{p.role}</span></Link>
+            <Link href="/sponsors" className="partner-logo" key={p.name} aria-label={`${p.name}, ${p.role}`}>
+              <span className="partner-logo-box">
+                {p.logo
+                  ? <Image src={p.logo} alt={p.name} fill sizes="(max-width: 960px) 45vw, 240px" />
+                  : <b>{p.name}</b>}
+              </span>
+              <span className="partner-logo-role">{p.role}</span>
+            </Link>
           ))}
         </div>
       </div>

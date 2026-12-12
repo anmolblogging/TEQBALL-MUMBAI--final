@@ -62,7 +62,7 @@ export default function SponsorsPage() {
       </section>
 
       <section className="section section--dark">
-        <div className="container split split--top">
+        <div className="container split partner-pitch">
           <div>
             <div className="eyebrow">Partner with us</div>
             <h2>Grow with Indian <span className="accent">teqball</span></h2>
