@@ -44,11 +44,13 @@ export default function Home() {
         </figure>
         </div>
       </section>
-      <div className="section">
-        <h2>Who we are</h2>
-        <p className="lede">Teqball Mumbai is a high-performance teqball club and ecosystem founded by Vinit Jain in 2021, running an athlete development pathway, the Mumbai Teq League, and the training ground behind India&apos;s Asian Youth Games teqball representative, built around teqball, the football-based table sport now on the programme at major multi-sport games across Asia.</p>
-        <div className="cta-row" style={{ marginTop: 22 }}><Link className="btn btn-primary" href="/about">Read more</Link></div>
-      </div>
+
+      <StatBar stats={[
+        { n: String(NATIONAL_MEDALS_TOTAL), l: `National medals: ${NATIONAL_MEDALS.gold} gold, ${NATIONAL_MEDALS.silver} silver, ${NATIONAL_MEDALS.bronze} bronze` },
+        { n: "7", l: "Mumbai Teq League seasons completed" },
+        { n: "300+", l: "Athletes developed since founding" },
+        { n: "12+", l: "International tours across three continents" },
+      ]} />
 
       <section className="section">
         <div className="container split">
