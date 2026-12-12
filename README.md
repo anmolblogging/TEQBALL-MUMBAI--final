@@ -14,4 +14,3 @@ npm run build   # static export-ready production build
 - `src/app/globals.css` — the concept's stylesheet, ported as-is
 - `public/images/` — photos extracted from the base64 blobs in the concept
 
-See `ISSUES.md` for everything that must be closed with the owner before launch.

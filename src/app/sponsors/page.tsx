@@ -1,22 +1,82 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { PageHero } from "@/components/ui";
-export const metadata: Metadata = { title: "Sponsors" };
+import Image from "next/image";
+import { PageHero, SectionHead, CtaBand, Btn } from "@/components/ui";
+import { PARTNERS, PARTNERED_WITH, BRANDS, CLUB } from "@/data";
+
+export const metadata: Metadata = {
+  title: "Partners",
+  description: "The partners and brands behind Teqball Mumbai and the Mumbai Teq League, and how to partner with India's high-performance teqball club.",
+};
+
+const OPPORTUNITIES = [
+  "Athlete partnerships", "Jersey branding", "National championships", "Mumbai Teq League",
+  "Digital content", "Event branding", "Grassroots programmes",
+];
+
 export default function SponsorsPage() {
   return (
     <>
-      <PageHero title="Built with the support of those who believe in the journey" />
-      <div className="section">
-        <div className="tier-label">Kit Partner</div>
-        <div className="partner-grid"><div className="partner-card"><h3>Royal Sports</h3><div className="role">Kit Partner</div><p>Description and key initiatives: needs confirmation from Teqball Mumbai before publishing.</p></div></div>
-        <div className="tier-label">Performance Partner</div>
-        <div className="partner-grid"><div className="partner-card"><h3>Max Protein</h3><div className="role">Protein Partner</div><p>Description and key initiatives: needs confirmation from Teqball Mumbai before publishing.</p></div></div>
-      </div>
-      <div className="closing-band">
-        <h2>Partner with Teqball Mumbai</h2>
-        <p style={{ color: "var(--paper-dim)", maxWidth: "60ch", marginTop: 12 }}>Athlete partnerships · Jersey branding · National championships · Mumbai Teq League · Digital content · Event branding · Grassroots programmes.</p>
-        <div className="cta-row"><Link className="btn btn-primary" href="/join">Build the future of Indian teqball with us</Link></div>
-      </div>
+      <PageHero crumb="Partners" title="Our partners" sub="Our partners help support the athletes, programmes and community that make Teqball Mumbai possible. We value the organisations that contribute to the development and visibility of the sport." />
+
+      <section className="section">
+        <div className="container">
+          <SectionHead eyebrow="Official & programme partners" title={<>The team <span className="accent">behind the team</span></>} />
+          <div className="grid grid-2 reveal-group">
+            {PARTNERS.map((p) => (
+              <div className="partner-tile" key={p.name}>
+                <span className="role">{p.role}</span>
+                <div>
+                  <h3>{p.name}</h3>
+                  <p>{p.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--alt">
+        <div className="container split split--top">
+          <div>
+            <div className="eyebrow">Partnered with</div>
+            <h2>Clubs, schools and <span className="accent">governing bodies</span></h2>
+            <p className="lede" style={{ marginTop: 20 }}>The organisations we have worked alongside to grow teqball in Mumbai and across India.</p>
+          </div>
+          <dl className="facts facts--wide">
+            {PARTNERED_WITH.map((p) => <div key={p.name}><dt>{p.name}</dt><dd>{p.desc}</dd></div>)}
+          </dl>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SectionHead eyebrow="Brand universe" title={<>Brands we have <span className="accent">worked with</span></>} lede="Brands that have partnered with Teqball Mumbai and the Mumbai Teq League across its seasons." />
+          <div className="brand-wall reveal-group">
+            {BRANDS.map((b) => (
+              <div className="brand-tile" key={b.name}>
+                <Image src={b.logo} alt={b.name} width={240} height={120} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--dark">
+        <div className="container split split--top">
+          <div>
+            <div className="eyebrow">Partner with us</div>
+            <h2>Grow with Indian <span className="accent">teqball</span></h2>
+            <p className="lede" style={{ marginTop: 20 }}>Put your brand alongside national champions, India&apos;s first Asian Youth Games teqball athlete, and a city league with 300+ athletes.</p>
+            <div className="btn-row"><Btn href={CLUB.forms.partner} variant="light" arrow>Partner with us</Btn></div>
+          </div>
+          <ul className="checklist">{OPPORTUNITIES.map((o) => <li key={o}><b>{o}</b></li>)}</ul>
+        </div>
+      </section>
+
+      <CtaBand title="Build the future of Indian teqball with us">
+        <Btn href={CLUB.forms.partner} arrow>Fill the partner form</Btn>
+        <Btn href="/join" variant="ghost">Other ways to get in touch</Btn>
+      </CtaBand>
     </>
   );
 }

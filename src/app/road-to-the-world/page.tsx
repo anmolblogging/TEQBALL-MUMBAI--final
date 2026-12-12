@@ -1,122 +1,132 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/ui";
-import { Pathway } from "@/components/Pathway";
-export const metadata: Metadata = { title: "Road to the World" };
+import { PageHero, CtaBand, Btn } from "@/components/ui";
+import { Pathway, type Stage } from "@/components/Pathway";
+import { CLUB } from "@/data";
 
-export type Stage = { name: string; tagline: string; intro: string[]; focus: string[]; goal: string };
+export const metadata: Metadata = {
+  title: "Road to the World | Teqball Athlete Development Pathway in India",
+  description: "Train with Teqball Mumbai and follow a structured athlete pathway from your first session to national competition and potential international representation.",
+};
 
 const STAGES: Stage[] = [
   {
-    name: "Discover",
-    tagline: "Find the Athlete Within",
+    name: "Train",
+    tagline: "Train with us",
     intro: [
-      "Every journey begins with an introduction to the sport.",
-      "Through grassroots programs, workshops, school and college initiatives, community sessions and open training opportunities, we introduce players to Teqball in an engaging and accessible environment.",
+      "Start with beginner or development training.",
+      "Build ball control, movement, coordination, technique, fitness and an understanding of the game in a structured, welcoming environment.",
     ],
     focus: [
-      "Introduction to Teqball and its fundamentals",
-      "Basic ball control and coordination",
+      "Introduction to teqball and its fundamentals",
+      "Ball control and coordination",
       "Movement, balance and agility",
+      "Technique and fitness",
       "Understanding the rules and format",
-      "Identifying natural talent and sporting potential",
     ],
-    goal: "Create a strong first connection with Teqball and identify players with the potential to progress.",
+    goal: "Build strong fundamentals and a real connection with the sport.",
   },
   {
-    name: "Develop",
-    tagline: "Build the Foundation",
+    name: "Qualify",
+    tagline: "Perform & qualify for the national stage",
     intro: [
-      "Talent needs the right environment to grow.",
-      "Players who want to progress enter a structured training pathway focused on technical ability, movement, fitness, tactical understanding and consistency.",
+      "Progress through structured training, internal assessments and competitive opportunities.",
+      "Athletes who meet the relevant standards can pursue qualification for district, state or national-level events, as applicable.",
     ],
     focus: [
-      "Structured coaching programs",
-      "Technical skill development",
-      "Footwork, movement and body control",
-      "Match awareness and tactical fundamentals",
-      "Physical conditioning and athletic development",
-      "Individual performance feedback",
+      "Structured coaching programmes",
+      "Internal assessments",
+      "Club and Mumbai Teq League competition",
+      "Match preparation and strategy",
+      "Qualification for district, state and national events",
     ],
-    goal: "Transform raw potential into a technically sound and disciplined Teqball player.",
+    goal: "Turn training into results that open the door to national competition.",
   },
   {
     name: "Compete",
-    tagline: "Turn Training Into Performance",
+    tagline: "Compete & achieve at national level",
     intro: [
-      "Training becomes meaningful when athletes learn to perform under pressure.",
-      "Players are progressively exposed to competitive environments, giving them the experience required to handle match situations, different opponents and tournament pressure.",
+      "Test your skills against the country's strongest players.",
+      "National performances, rankings and selection criteria help determine the next opportunities available to each athlete.",
     ],
     focus: [
-      "Club and local competitions",
-      "Mumbai-level tournaments",
-      "State and national competitions",
-      "Match preparation and strategy",
-      "Competitive mindset",
-      "Performance analysis and learning from competition",
-    ],
-    goal: "Develop athletes who can consistently translate training into competitive performance.",
-  },
-  {
-    name: "Perform",
-    tagline: "Compete at the Highest National Level",
-    intro: [
-      "At this stage, the focus shifts from participation to performance.",
-      "Athletes receive more specialised preparation designed around their individual strengths, weaknesses and competitive goals.",
-    ],
-    focus: [
+      "National championships",
+      "Selection trials and qualifiers",
       "High-performance training",
-      "Advanced technical and tactical development",
-      "Sport-specific fitness",
-      "Competition planning",
       "Performance analysis",
       "Mental preparation and match management",
-      "Preparation for elite national competitions",
     ],
-    goal: "Develop athletes capable of competing consistently at the highest levels of Indian Teqball.",
+    goal: "Compete consistently at the highest level of Indian teqball.",
   },
   {
-    name: "Represent",
-    tagline: "Take Mumbai to the World",
+    name: "Go global",
+    tagline: "Earn international rankings & compete abroad",
     intro: [
-      "The ultimate competitive pathway is representing India on the international stage.",
-      "Athletes progressing through the system are prepared for the demands of international competition, with exposure to higher levels of play and the opportunity to compete against athletes from around the world.",
+      "Athletes who qualify for international events can compete for rankings, experience and results on the international circuit.",
+      "Strong performances help build an athlete's profile and future opportunities.",
     ],
     focus: [
-      "International tournament preparation",
-      "Representing India in international competitions",
+      "FITEQ international events",
+      "International ranking points",
       "International match experience",
-      "Advanced tactical preparation",
       "Travel and competition readiness",
-      "Maintaining elite-level performance",
+      "Advanced tactical preparation",
     ],
-    goal: "Create athletes capable of carrying the Teqball Mumbai journey onto the international stage and representing India with pride.",
+    goal: "Build an international profile through results on the world circuit.",
+  },
+  {
+    name: "Asia & world",
+    tagline: "Pursue the Asian & world stage",
+    intro: [
+      "Depending on age category, event eligibility, national selection and qualification regulations, athletes may have opportunities to pursue competitions organised under the Olympic Council of Asia (OCA).",
+      "These include the Asian Youth Games, Asian Games, Asian Indoor and Martial Arts Games, and Asian Beach Games, where teqball is part of the programme. Athletes may also target FITEQ international events and World Championships.",
+    ],
+    focus: [
+      "Asian Youth Games",
+      "Asian Games",
+      "Asian Indoor and Martial Arts Games",
+      "Asian Beach Games",
+      "FITEQ World Championships",
+    ],
+    goal: "Represent India on the Asian and world stage.",
   },
   {
     name: "Inspire",
-    tagline: "Become the Next Generation’s Role Model",
+    tagline: "Inspire the next generation",
     intro: [
-      "The journey doesn’t end with competition.",
-      "Athletes who reach the highest levels become an important part of the ecosystem, inspiring younger players, sharing their experience and helping create the next generation of Teqball athletes.",
+      "The journey does not end at representation.",
+      "Experienced athletes can become role models, mentors and contributors to the next generation of Indian teqball.",
     ],
     focus: [
       "Mentoring emerging athletes",
-      "Giving back to the Teqball community",
-      "Developing leadership qualities",
       "Supporting grassroots growth",
-      "Inspiring young players",
+      "Developing leadership qualities",
       "Creating future coaches, leaders and champions",
     ],
-    goal: "Build a self-sustaining sporting ecosystem where today’s athletes inspire tomorrow’s champions.",
+    goal: "Build an ecosystem where today's athletes inspire tomorrow's champions.",
   },
 ];
 
 export default function RoadPage() {
   return (
     <>
-      <PageHero title="The Road to the World" sub="Athlete Development Roadmap: from first touch to representing India.">
-        <p className="page-sub">Teqball Mumbai isn&apos;t a place you drop in to play once. It&apos;s a pathway.<br />Our development model is designed to take players through every stage of their Teqball journey, from discovering the sport and building fundamentals to competing at the highest levels and inspiring the next generation.</p>
-      </PageHero>
-      <Pathway stages={STAGES} />
+      <PageHero crumb="Road to the World" title="The road to the world" sub="Every athlete's journey begins with a first touch. At Teqball Mumbai, we turn that first experience into a structured development journey through coaching, training, competition and performance opportunities." />
+      <section className="section section--alt">
+        <div className="container">
+          <div className="section-head"><div><div className="eyebrow">The athlete pathway</div><h2>From first touch to <span className="accent">representing India</span></h2></div></div>
+          <Pathway stages={STAGES} />
+        </div>
+      </section>
+      <section className="section">
+        <div className="container">
+          <blockquote className="quote">
+            <p>Our promise is not to guarantee a place on the world stage. It is to provide committed athletes with coaching, preparation, competition exposure and guidance to pursue that opportunity.</p>
+          </blockquote>
+        </div>
+      </section>
+      <CtaBand title="Start at step one" text="The pathway is earned through hard work, results and the applicable selection criteria. It starts with your first session.">
+        <Btn href={CLUB.forms.train} arrow>Train with us</Btn>
+        <Btn href="/train" variant="ghost">See the programmes</Btn>
+      </CtaBand>
     </>
   );
 }

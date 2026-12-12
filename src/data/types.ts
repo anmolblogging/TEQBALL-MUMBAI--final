@@ -1,7 +1,5 @@
 export type Person = {
   id: string;
-  real?: boolean;
-  sample?: boolean;
   staff?: boolean;
   name: string;
   initials: string;
@@ -11,9 +9,7 @@ export type Person = {
   club?: string;
   coach?: string;
   achievements: string[];
-  bio: string;
-  sampleBio?: boolean;
-  note?: string;
+  bio?: string;
 };
 
 export type RecordType = "national" | "international" | "ayg" | "trial";
@@ -26,7 +22,6 @@ export type AchievementRecord = {
   athlete: string;
   result: string;
   type: RecordType;
-  source: string;
 };
 
 export type LeagueWinner = { season: number; team: string; captain: string };

@@ -1,7 +1,6 @@
 [
   {
     "id": "vinitjain-coach",
-    "real": true,
     "name": "Vinit Jain",
     "initials": "VJ",
     "categories": [
@@ -24,13 +23,10 @@
       "Champion Captain - Penta TC, Mumbai Teq League Season 4",
       "Champion Captain - Penta TC, Mumbai Teq League Season 1"
     ],
-    "bio": "SAMPLE COPY. This space is reserved for Vinit's founder narrative. See the dedicated Founder page for the full editorial treatment.",
-    "sampleBio": true,
     "staff": true
   },
   {
     "id": "glennwilliams-coach",
-    "real": true,
     "name": "Glenn Williams",
     "initials": "GW",
     "categories": [
@@ -49,13 +45,10 @@
       "Silver - Mixed Doubles with Shiza Khan, National Championship 2024 (Mumbai)",
       "Silver - Men's Doubles with Vinit Jain, National Championship 2023 (Nashik)"
     ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
     "staff": true
   },
   {
     "id": "libinvaliyavila-coach",
-    "real": true,
     "name": "Libin Valiyavila",
     "initials": "LV",
     "categories": [
@@ -72,9 +65,6 @@
       "Silver - Men's Doubles with Glenn Williams, Senior National Teqball Championship 2022 (Erode)",
       "3rd in trials - Men's Doubles with Glenn Williams, Asian Games Selection Trials 2026 (Nashik)"
     ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai.",
     "staff": true
   }
 ]

@@ -1,69 +1,163 @@
 [
   {
     "year": 2026,
-    "event": "Asian Games Selections Trials",
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Vinit Jain",
+    "result": "1st in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Libin Valiyavila",
+    "result": "2nd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Dhruv Choudhary",
+    "result": "3rd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Singles",
+    "athlete": "Chirag Das",
+    "result": "3rd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Doubles",
+    "athlete": "Vinit Jain / Dev Panchal",
+    "result": "1st in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Doubles",
+    "athlete": "Glenn Williams / Libin Valiyavila",
+    "result": "2nd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Men's Doubles",
+    "athlete": "Pratham Kedia / Chirag Das",
+    "result": "3rd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Mixed Doubles",
+    "athlete": "Glenn Williams / Shiza Khan",
+    "result": "2nd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Mixed Doubles",
+    "athlete": "Vinit Boliya / Disha Wankhede",
+    "result": "3rd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "National Qualifiers for World Championship 2026",
+    "location": "India",
+    "date": "2026",
+    "discipline": "Women's Doubles",
+    "athlete": "Shiza Khan / Disha Wankhede",
+    "result": "2nd in qualifiers",
+    "type": "trial"
+  },
+  {
+    "year": 2026,
+    "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "1st in trials",
-    "type": "trial",
-    "source": "Club records - trial result; final Asian Games 2026 squad needs confirmation from Teqball Mumbai"
+    "type": "trial"
   },
   {
     "year": 2026,
-    "event": "Asian Games Selections Trials",
+    "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Dev Panchal",
     "result": "2nd in trials",
-    "type": "trial",
-    "source": "Club records - trial result; final Asian Games 2026 squad needs confirmation from Teqball Mumbai"
+    "type": "trial"
   },
   {
     "year": 2026,
-    "event": "Asian Games Selections Trials",
+    "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
     "discipline": "Men's Doubles",
     "athlete": "Chirag Das / Santosh Suthar",
     "result": "3rd in trials",
-    "type": "trial",
-    "source": "Club records - trial result; final Asian Games 2026 squad needs confirmation from Teqball Mumbai"
+    "type": "trial"
   },
   {
     "year": 2026,
-    "event": "Asian Games Selections Trials",
+    "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
     "discipline": "Mixed Doubles",
     "athlete": "Glenn Williams / Shiza Khan",
     "result": "2nd in trials",
-    "type": "trial",
-    "source": "Club records - trial result; final Asian Games 2026 squad needs confirmation from Teqball Mumbai"
+    "type": "trial"
   },
   {
     "year": 2026,
-    "event": "Asian Games Selections Trials",
+    "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
     "discipline": "Women's Singles",
     "athlete": "Shiza Khan",
     "result": "2nd in trials",
-    "type": "trial",
-    "source": "Club records - trial result; final Asian Games 2026 squad needs confirmation from Teqball Mumbai"
+    "type": "trial"
   },
   {
     "year": 2026,
-    "event": "Asian Games Selections Trials",
+    "event": "Asian Games Selection Trials",
     "location": "Nashik",
     "date": "2026",
     "discipline": "Men's Doubles",
     "athlete": "Glenn Williams / Libin Valiyavila",
     "result": "3rd in trials",
-    "type": "trial",
-    "source": "Club records - trial result; final Asian Games 2026 squad needs confirmation from Teqball Mumbai (Joint/duplicate third-place structure should be verified before publication)"
+    "type": "trial"
   },
   {
     "year": 2025,
@@ -73,8 +167,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -84,8 +177,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Glenn Williams",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -95,8 +187,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Glenn Williams / Shiza Khan",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -106,8 +197,7 @@
     "discipline": "Women's Singles",
     "athlete": "Shiza Khan",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -117,8 +207,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Dev Panchal / Pratham Kedia",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -128,8 +217,7 @@
     "discipline": "Men's Singles",
     "athlete": "Atharva Sakpal",
     "result": "Ranked 9th",
-    "type": "ayg",
-    "source": "Club records; confirmed via FITEQ / OCA official results"
+    "type": "ayg"
   },
   {
     "year": 2025,
@@ -139,8 +227,7 @@
     "discipline": "Team India Coach",
     "athlete": "Vinit Jain",
     "result": "Team India Coach",
-    "type": "ayg",
-    "source": "Club records; confirmed via FITEQ / OCA official results"
+    "type": "ayg"
   },
   {
     "year": 2025,
@@ -150,8 +237,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Rudra Sagevekar / Janak Pangham",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -161,8 +247,7 @@
     "discipline": "Men's Singles",
     "athlete": "Atharva Sakpal",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -172,8 +257,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Atharva Sakpal / Kavya Jogi",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2025,
@@ -183,8 +267,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Jash Jain / Sairaj Bijam",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2024,
@@ -194,8 +277,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2024,
@@ -205,8 +287,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Glenn Williams",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2024,
@@ -216,8 +297,7 @@
     "discipline": "Women's Singles",
     "athlete": "Shiza Khan",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2024,
@@ -227,8 +307,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Shiza Khan / Glenn Williams",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2024,
@@ -238,8 +317,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Dev Panchal / Pratham Kedia",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2024,
@@ -249,8 +327,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -260,8 +337,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Glenn Williams",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -271,8 +347,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -282,8 +357,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Libin Valiyavila / Pratham Kedia",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -293,8 +367,7 @@
     "discipline": "Women's Doubles",
     "athlete": "Quimcy Dsouza / Bhumi Deshmukh",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -304,8 +377,7 @@
     "discipline": "Women's Doubles",
     "athlete": "Shiza Khan / Boglarka Simo",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -315,8 +387,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Vinit Jain / Quimcy Dsouza",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -326,8 +397,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Glenn Williams / Shiza Khan",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -337,8 +407,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Declan Gonsalves / Bhumi Deshmukh",
     "result": "Rank 22",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -348,8 +417,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Rank 33",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -359,8 +427,7 @@
     "discipline": "Men's Singles",
     "athlete": "Declan Gonsalves",
     "result": "Rank 33",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -370,8 +437,7 @@
     "discipline": "Men's Singles",
     "athlete": "Harshal Sutaria",
     "result": "Rank 65",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -381,8 +447,7 @@
     "discipline": "Men's Singles",
     "athlete": "Dev Panchal",
     "result": "Rank 65",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -392,8 +457,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Declan Gonsalves",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -403,8 +467,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Dev Panchal / Harshal Sutaria",
     "result": "Rank 33",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -414,8 +477,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -425,8 +487,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -436,8 +497,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Anas Baig / Quimcy Dsouza",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -447,8 +507,7 @@
     "discipline": "Women's Singles",
     "athlete": "Quimcy Dsouza",
     "result": "Gold",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -458,8 +517,7 @@
     "discipline": "Men's Singles",
     "athlete": "Declan Gonsalves",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -469,8 +527,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Glenn Williams",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -480,8 +537,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Glenn Williams / Shiza Khan",
     "result": "Silver",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -491,8 +547,7 @@
     "discipline": "Women's Singles",
     "athlete": "Shiza Khan",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -502,8 +557,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Pratyaksh Shetty / Bhumi Deshmukh",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -513,8 +567,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Dev Panchal / Pratham Kedia",
     "result": "Bronze",
-    "type": "national",
-    "source": "Club records"
+    "type": "national"
   },
   {
     "year": 2023,
@@ -524,8 +577,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -535,8 +587,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Declan Gonsalves / Anas Baig",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -546,8 +597,7 @@
     "discipline": "Women's Singles",
     "athlete": "Quimcy Dsouza",
     "result": "Rank 33",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -557,8 +607,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Anas Baig / Quimcy Dsouza",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -568,8 +617,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -579,8 +627,7 @@
     "discipline": "Men's Singles",
     "athlete": "Declan Gonsalves",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -590,8 +637,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Chirag Das",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -601,8 +647,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -612,8 +657,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Dev Panchal / Pratham Kedia",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -623,8 +667,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Anas Baig / Quimcy Dsouza",
     "result": "Rank 5",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -634,8 +677,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Glenn Williams",
     "result": "Rank 5",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -645,8 +687,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Rank 5",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -656,8 +697,7 @@
     "discipline": "Women's Doubles",
     "athlete": "Quimcy Dsouza / Chelsea Dsilva",
     "result": "Rank 5",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
   },
   {
     "year": 2023,
@@ -667,8 +707,17 @@
     "discipline": "Mixed Doubles",
     "athlete": "Vinit Jain / Quimcy Dsouza",
     "result": "Rank 13",
-    "type": "international",
-    "source": "Club records"
+    "type": "international"
+  },
+  {
+    "year": 2022,
+    "event": "Senior National Teqball Championship",
+    "location": "Erode",
+    "date": "2022",
+    "discipline": "Men's Singles",
+    "athlete": "Vinit Jain",
+    "result": "Gold",
+    "type": "national"
   },
   {
     "year": 2022,
@@ -678,8 +727,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Gold",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -689,8 +737,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Glenn Williams / Libin Valiyavila",
     "result": "Silver",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -700,8 +747,7 @@
     "discipline": "Women's Doubles",
     "athlete": "Shiza Khan / Bhumi Deshmukh",
     "result": "Gold",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -711,8 +757,7 @@
     "discipline": "Women's Doubles",
     "athlete": "Aditi Singh / Heena Shah",
     "result": "Silver",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -722,8 +767,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Anas Baig / Bhumi Deshmukh",
     "result": "Gold",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -733,8 +777,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Glenn Williams / Shiza Khan",
     "result": "Silver",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -744,8 +787,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Vinit Jain / Aditi Singh",
     "result": "Bronze",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2022,
@@ -755,8 +797,7 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Rank 29",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -766,8 +807,7 @@
     "discipline": "Women's Singles",
     "athlete": "Quimcy Dsouza",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -777,8 +817,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -788,8 +827,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Anas Baig / Quimcy Dsouza",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -799,8 +837,7 @@
     "discipline": "Doubles",
     "athlete": "Vinit Jain / Anas Baig",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -810,8 +847,7 @@
     "discipline": "Doubles",
     "athlete": "Dishit Jain / Glenn Williams",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -821,8 +857,7 @@
     "discipline": "Doubles",
     "athlete": "Vinit Jain / Dishit Jain",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -832,8 +867,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Vinit Jain / Quimcy Dsouza",
     "result": "Rank 17",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -843,8 +877,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Anas Baig / Declan Gonsalves",
     "result": "Rank 9",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -854,8 +887,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Dev Panchal / Kapil Talwar",
     "result": "Rank 25",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2022,
@@ -865,8 +897,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Harshal Sutaria / Ronald Dsouza",
     "result": "Rank 25",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
   },
   {
     "year": 2021,
@@ -876,8 +907,7 @@
     "discipline": "Men's Doubles",
     "athlete": "Vinit Jain / Anas Baig",
     "result": "Gold",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2021,
@@ -887,8 +917,7 @@
     "discipline": "Women's Doubles",
     "athlete": "Shreya Phadale / Bhumi Deshmukh",
     "result": "Bronze",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2021,
@@ -898,8 +927,7 @@
     "discipline": "Mixed Doubles",
     "athlete": "Anas Baig / Bhumi Deshmukh",
     "result": "Bronze",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "national"
   },
   {
     "year": 2019,
@@ -909,8 +937,17 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Rank 5 (Won India's first-ever international Teqball match)",
-    "type": "international",
-    "source": "Teqball Mumbai brochure archive"
+    "type": "international"
+  },
+  {
+    "year": 2019,
+    "event": "1st Asian-Pacific Teqball Cup",
+    "location": "China",
+    "date": "2019",
+    "discipline": "Men's Doubles",
+    "athlete": "Vinit Jain",
+    "result": "Rank 7",
+    "type": "international"
   },
   {
     "year": 2019,
@@ -920,7 +957,6 @@
     "discipline": "Men's Singles",
     "athlete": "Vinit Jain",
     "result": "Gold",
-    "type": "national",
-    "source": "Teqball Mumbai brochure archive (Vinit Jain's individual record, pre-dating the club's 2021 founding)"
+    "type": "national"
   }
 ]
