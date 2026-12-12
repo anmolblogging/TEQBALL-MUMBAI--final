@@ -43,7 +43,9 @@ export const viewport: Viewport = { themeColor: "#000000" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    // data-scroll-behavior: lets Next.js switch off our CSS smooth scrolling while it changes page, so a new
+    // page always opens at the very top (otherwise it lands with the hero hidden under the sticky header).
+    <html lang="en" className={`${display.variable} ${body.variable}`} data-scroll-behavior="smooth">
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
         <Header />

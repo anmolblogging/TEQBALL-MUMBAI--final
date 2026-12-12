@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { CountUp } from "./CountUp";
-import { ArrowRight } from "./icons";
+import { ArrowRight, Medal } from "./icons";
 import { medalCount, resultKind, resultLabel, splitName, type Person } from "@/data";
 
 export function PageHero({
@@ -84,7 +84,6 @@ export function CtaBand({ title, text, children }: { title: React.ReactNode; tex
     <section className="cta-section">
       <div className="container">
         <div className="cta-band">
-          <Image className="cta-bg" src="/images/nationals-nashik-2025.jpg" alt="" fill sizes="(max-width: 1240px) 100vw, 1240px" aria-hidden />
           <div className="cta-main">
             <div className="eyebrow">Join the movement</div>
             <h2>{title}</h2>
@@ -116,7 +115,6 @@ export function PlayerCard({ p }: { p: Person }) {
   return (
     <Link href={`/athletes/${p.id}`} className="player-card">
       <div className="player-visual">
-        <Image className="crest-wm" src="/images/crest.png" alt="" width={240} height={240} aria-hidden />
         <div className="flag">
           {isChamp && <span className="pill pill--gold">National champion</span>}
           {!isChamp && isIntl && <span className="pill">International</span>}
@@ -124,9 +122,9 @@ export function PlayerCard({ p }: { p: Person }) {
         <span className="mono" aria-hidden>{p.initials}</span>
         {(m.gold + m.silver + m.bronze) > 0 && (
           <div className="player-medals" aria-label="National medals">
-            {m.gold > 0 && <span className="medal-dot g"><i />{m.gold}</span>}
-            {m.silver > 0 && <span className="medal-dot s"><i />{m.silver}</span>}
-            {m.bronze > 0 && <span className="medal-dot b"><i />{m.bronze}</span>}
+            {m.gold > 0 && <span className="medal-chip g"><Medal />{m.gold}</span>}
+            {m.silver > 0 && <span className="medal-chip s"><Medal />{m.silver}</span>}
+            {m.bronze > 0 && <span className="medal-chip b"><Medal />{m.bronze}</span>}
           </div>
         )}
       </div>

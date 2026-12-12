@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { NAV_GROUPS } from "./nav";
-import { Chevron, Instagram, ArrowRight } from "./icons";
+import { Chevron, InstagramBrand, ArrowRight } from "./icons";
 import { CLUB } from "@/data";
 
 const isActive = (pathname: string, href: string) => pathname === href || pathname.startsWith(href + "/");
@@ -14,9 +14,12 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => { setOpen(false); }, [pathname]);
+  // Lock page scroll on <html>, not <body>: html/body use overflow-x: clip, so hiding overflow on <body> would make it
+  // the scroll container and the sticky header would scroll away, leaving a gap above the open menu.
   useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
-    return () => { document.body.style.overflow = ""; };
+    const root = document.documentElement;
+    root.style.overflow = open ? "hidden" : "";
+    return () => { root.style.overflow = ""; };
   }, [open]);
 
   return (
@@ -49,7 +52,7 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
-          <a className="icon-btn" href={CLUB.instagram} target="_blank" rel="noopener noreferrer" aria-label="Teqball Mumbai on Instagram"><Instagram /></a>
+          <a className="icon-btn icon-btn--ig" href={CLUB.instagram} target="_blank" rel="noopener noreferrer" aria-label="Teqball Mumbai on Instagram"><InstagramBrand /></a>
           <Link className="btn btn--primary btn--sm" href="/join">Join the club</Link>
           <button
             type="button"

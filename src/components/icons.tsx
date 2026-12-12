@@ -1,6 +1,17 @@
 type P = { className?: string };
 const base = { fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, viewBox: "0 0 24 24", "aria-hidden": true };
 
+// Medal on a ribbon. Colours come from CSS (.m-face etc.) so one shape serves gold, silver and bronze.
+export const Medal = (p: P) => (
+  <svg viewBox="0 0 24 28" aria-hidden {...p}>
+    <path className="m-rib-l" d="M4 1h5.5L14 12H8.5z" />
+    <path className="m-rib-r" d="M20 1h-5.5L10 12h5.5z" />
+    <circle className="m-face" cx="12" cy="19" r="7.5" />
+    <circle className="m-ring" cx="12" cy="19" r="5.2" />
+    <path className="m-star" d="M12 16.2l.71 1.83 1.95.1-1.52 1.24.51 1.9L12 20.2l-1.65 1.07.51-1.9-1.52-1.24 1.95-.1z" />
+  </svg>
+);
+
 export const ArrowRight = (p: P) => <svg {...base} {...p}><path d="M5 12h14M13 6l6 6-6 6" /></svg>;
 export const ArrowLeft = (p: P) => <svg {...base} {...p}><path d="M19 12H5M11 6l-6 6 6 6" /></svg>;
 export const Chevron = (p: P) => <svg {...base} {...p} strokeWidth={3}><path d="M6 9l6 6 6-6" /></svg>;
@@ -23,9 +34,30 @@ export const Building = (p: P) => <svg {...base} {...p}><rect x="4" y="3" width=
 export const Bolt = (p: P) => <svg {...base} {...p}><path d="M13 2L4 14h7l-1 8 9-12h-7z" /></svg>;
 export const Info = (p: P) => <svg {...base} {...p}><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.5" /></svg>;
 
+// Instagram glyph (outline camera), single colour: used in the footer row with the other social icons.
 export const Instagram = (p: P) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden {...p}>
-    <path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1C2.7 9.5 2.7 9.9 2.7 12s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm5.1-8.2a1.1 1.1 0 110-2.3 1.1 1.1 0 010 2.3z" />
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden {...p}>
+    <rect x="3" y="3" width="18" height="18" rx="5.2" />
+    <circle cx="12" cy="12" r="4.1" />
+    <circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none" />
+  </svg>
+);
+// Instagram app-icon logo in its brand gradient: used in the header.
+export const InstagramBrand = (p: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden {...p}>
+    <defs>
+      <radialGradient id="ig-brand-grad" cx="0.3" cy="1.07" r="1.5">
+        <stop offset="0" stopColor="#fdf497" />
+        <stop offset="0.05" stopColor="#fdf497" />
+        <stop offset="0.45" stopColor="#fd5949" />
+        <stop offset="0.6" stopColor="#d6249f" />
+        <stop offset="0.9" stopColor="#285aeb" />
+      </radialGradient>
+    </defs>
+    <rect x="1" y="1" width="22" height="22" rx="6.4" fill="url(#ig-brand-grad)" />
+    <rect x="5.3" y="5.3" width="13.4" height="13.4" rx="4" fill="none" stroke="#fff" strokeWidth={1.8} />
+    <circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" strokeWidth={1.8} />
+    <circle cx="16.2" cy="7.8" r="1" fill="#fff" />
   </svg>
 );
 export const Facebook = (p: P) => (

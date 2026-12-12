@@ -3,6 +3,7 @@ import Link from "next/link";
 import { StatBar, SectionHead, Btn, CtaBand, PlayerCard } from "@/components/ui";
 import ResultsList from "@/components/ResultsList";
 import StoryCard from "@/components/StoryCard";
+import JourneyTrack from "@/components/JourneyTrack";
 import { ArrowRight, Users, Trophy, Handshake } from "@/components/icons";
 import { getPerson, RECORDS, resultKind, LEAGUE_WINNERS, NATIONAL_MEDALS, NATIONAL_MEDALS_TOTAL, type Person } from "@/data";
 import { STORIES } from "@/data/stories";
@@ -20,6 +21,11 @@ const JOURNEY = [
   ["2025", <>Atharva Sakpal represents India at the <b>Asian Youth Games, Bahrain</b>, with Vinit Jain as Team India coach.</>],
   ["2026", <>Vinit Jain <b>tops the Men&apos;s Singles</b> Asian Games Selection Trials in Nashik.</>],
 ] as const;
+
+// Same three stories as before; the one with a photo leads as the large card.
+const HOME_STORIES = STORIES.slice(0, 3);
+const LEAD_STORY = HOME_STORIES.find((s) => s.image) ?? HOME_STORIES[0];
+const SIDE_STORIES = HOME_STORIES.filter((s) => s !== LEAD_STORY);
 
 export default function Home() {
   const latestSeason = LEAGUE_WINNERS[LEAGUE_WINNERS.length - 1];
@@ -112,9 +118,21 @@ export default function Home() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead eyebrow="Our journey" title="From Mumbai to the world" lede="Seven years from a first international win to a national team coaching role, and a squad that has competed on three continents." link="/about" linkLabel="The full journey" />
-          <ol className="journey-track">
-            {JOURNEY.map(([y, t]) => <li key={y}><span className="jt-year">{y}</span><span className="jt-dot" aria-hidden /><p>{t}</p></li>)}
-          </ol>
+          <JourneyTrack>
+            <ol className="journey-track">
+              {JOURNEY.map(([y, t], i) => {
+                // "2022–24": text unchanged; the range end is set smaller so it matches the single years.
+                const [start, end] = y.split("–");
+                return (
+                  <li key={y} style={{ "--i": i } as React.CSSProperties}>
+                    <span className="jt-year">{start}{end && <span className="jt-range">–{end}</span>}</span>
+                    <span className="jt-dot" aria-hidden />
+                    <p>{t}</p>
+                  </li>
+                );
+              })}
+            </ol>
+          </JourneyTrack>
         </div>
       </section>
 
@@ -122,20 +140,20 @@ export default function Home() {
         <div className="container">
           <SectionHead eyebrow="Get involved" title={<>Find your <span className="accent">place</span> in the club</>} />
           <div className="grid grid-3 reveal-group">
-            <Link href="/train" className="card card--hover card-link">
-              <div className="icon"><Users /></div>
+            <Link href="/train" className="card card--hover card-link card--bgicon">
+              <Users className="card-bg-icon" />
               <h3>Train with us</h3>
               <p>Five programmes, from weekly community sessions for beginners to the daily elite squad.</p>
               <span className="link-arrow">Find your programme<ArrowRight /></span>
             </Link>
-            <Link href="/league" className="card card--hover card-link">
-              <div className="icon"><Trophy /></div>
+            <Link href="/league" className="card card--hover card-link card--bgicon">
+              <Trophy className="card-bg-icon" />
               <h3>Mumbai Teq League</h3>
               <p>Seven seasons, 300+ athletes. Season {latestSeason.season} champions: {latestSeason.team}. Register interest for Season {latestSeason.season + 1}.</p>
               <span className="link-arrow">Explore the league<ArrowRight /></span>
             </Link>
-            <Link href="/sponsors" className="card card--hover card-link">
-              <div className="icon"><Handshake /></div>
+            <Link href="/sponsors" className="card card--hover card-link card--bgicon">
+              <Handshake className="card-bg-icon" />
               <h3>Partner with us</h3>
               <p>Athlete partnerships, jersey branding, league and event sponsorship, and grassroots programmes.</p>
               <span className="link-arrow">Partnership options<ArrowRight /></span>
@@ -147,8 +165,11 @@ export default function Home() {
       <section className="section section--alt">
         <div className="container">
           <SectionHead eyebrow="Stories" title={<>Inside the <span className="accent">movement</span></>} link="/stories" linkLabel="More stories" />
-          <div className="grid grid-3 reveal-group">
-            {STORIES.slice(0, 3).map((s) => <StoryCard key={s.title} s={s} />)}
+          <div className="stories-feature reveal-group">
+            <StoryCard s={LEAD_STORY} variant="feature" />
+            <div className="stories-stack">
+              {SIDE_STORIES.map((s) => <StoryCard key={s.title} s={s} variant="compact" />)}
+            </div>
           </div>
         </div>
       </section>
