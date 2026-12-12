@@ -91,7 +91,7 @@ export default async function AthletePage({ params }: { params: Promise<{ id: st
           <div>
             <div className="eyebrow">Career highlights</div>
             <h2 style={{ marginBottom: 24 }}>Highlights</h2>
-            {!p.sampleBio && p.bio && <p className="lede" style={{ marginBottom: 24 }}>{p.bio}</p>}
+            {p.bio && <p className="lede" style={{ marginBottom: 24 }}>{p.bio}</p>}
             {summary && <p className="lede" style={{ marginBottom: 28 }}>{summary}</p>}
             {p.achievements.length ? (
               <ul className="highlights">

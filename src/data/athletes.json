@@ -1,7 +1,6 @@
 [
   {
     "id": "vinitjain",
-    "real": true,
     "name": "Vinit Jain",
     "initials": "VJ",
     "categories": [
@@ -26,13 +25,10 @@
       "Champion Captain - Penta TC, Mumbai Teq League Season 7",
       "Champion Captain - Penta TC, Mumbai Teq League Season 4",
       "Champion Captain - Penta TC, Mumbai Teq League Season 1"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "glennwilliams",
-    "real": true,
     "name": "Glenn Williams",
     "initials": "GW",
     "categories": [
@@ -50,13 +46,10 @@
       "Silver - Men's Doubles with Vinit Jain, National Championship 2024 (Mumbai)",
       "Silver - Mixed Doubles with Shiza Khan, National Championship 2024 (Mumbai)",
       "Silver - Men's Doubles with Vinit Jain, National Championship 2023 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "shizakhan",
-    "real": true,
     "name": "Shiza Khan",
     "initials": "SK",
     "categories": [
@@ -75,13 +68,10 @@
       "Silver - Women's Singles, 6th Teqball Open National Championship 2025 (Nashik)",
       "Silver - Women's Singles, National Championship 2024 (Mumbai)",
       "Silver - Mixed Doubles with Glenn Williams, National Championship 2024 (Mumbai)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "devpanchal",
-    "real": true,
     "name": "Dev Panchal",
     "initials": "DP",
     "categories": [
@@ -99,13 +89,10 @@
       "Bronze - Men's Doubles with Pratham Kedia, National Championship 2024 (Mumbai)",
       "Bronze - Men's Doubles with Pratham Kedia, National Championship 2023 (Nashik)",
       "Rank 33 - Men's Doubles with Harshal Sutaria, European Teqball Tour 2023 (Spain)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "prathamkedia",
-    "real": true,
     "name": "Pratham Kedia",
     "initials": "PK",
     "categories": [
@@ -122,13 +109,10 @@
       "Rank 17 - Men's Doubles with Dev Panchal, Teqball World Series 2023 (Quy Nhon, Vietnam)",
       "Bronze - Men's Doubles with Dev Panchal, National Championship 2024 (Mumbai)",
       "Bronze - Men's Doubles with Dev Panchal, National Championship 2023 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "atharvasakpal",
-    "real": true,
     "name": "Atharva Sakpal",
     "initials": "AS",
     "categories": [
@@ -144,13 +128,10 @@
       "Gold - Men's Singles, National Championship – Youth 2025 (Nashik)",
       "Ranked 9th - Men's Singles, Asian Youth Games 2025 (Bahrain)",
       "Silver - Mixed Doubles with Kavya Jogi, National Championship – Youth 2025 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "kavyajogi",
-    "real": true,
     "name": "Kavya Jogi",
     "initials": "KJ",
     "categories": [
@@ -162,13 +143,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Silver - Mixed Doubles with Atharva Sakpal, National Championship – Youth 2025 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "jashjain",
-    "real": true,
     "name": "Jash Jain",
     "initials": "JJ",
     "categories": [
@@ -180,13 +158,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Bronze - Men's Doubles with Sairaj Bijam, National Championship – Youth 2025 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "sairajbijam",
-    "real": true,
     "name": "Sairaj Bijam",
     "initials": "SB",
     "categories": [
@@ -198,13 +173,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Bronze - Men's Doubles with Jash Jain, National Championship – Youth 2025 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "rudrasagevekar",
-    "real": true,
     "name": "Rudra Sagevekar",
     "initials": "RS",
     "categories": [
@@ -216,13 +188,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Gold - Men's Doubles with Janak Pangham, National Championship – Sub-Junior 2025 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "janakpangham",
-    "real": true,
     "name": "Janak Pangham",
     "initials": "JP",
     "categories": [
@@ -234,13 +203,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Gold - Men's Doubles with Rudra Sagevekar, National Championship – Sub-Junior 2025 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "anasbaig",
-    "real": true,
     "name": "Anas Baig",
     "initials": "AB",
     "categories": [
@@ -261,13 +227,10 @@
       "Rank 9 - Men's Doubles with Declan Gonsalves, Asian Tour 2023 (Dubai, UAE)",
       "Champion Captain - Ravens Sports, Mumbai Teq League Season 5",
       "Champion Captain - Armaan Charities, Mumbai Teq League Season 2"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "declangonsalves",
-    "real": true,
     "name": "Declan Gonsalves",
     "initials": "DG",
     "categories": [
@@ -286,13 +249,10 @@
       "Rank 5 - Men's Doubles with Anas Baig, Thailand Tour 2023 (Koh Samui, Thailand)",
       "Rank 9 - Men's Doubles with Anas Baig, Teqball World Series 2022 (Poland)",
       "Silver - Men's Singles, National Championship 2023 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "quimcydsouza",
-    "real": true,
     "name": "Quimcy Dsouza",
     "initials": "QD",
     "categories": [
@@ -311,13 +271,10 @@
       "Rank 9 - Mixed Doubles with Vinit Jain, Asian Tour 2023 (Dubai, UAE)",
       "Rank 5 - Women's Doubles with Chelsea Dsilva, Thailand Tour 2023 (Koh Samui, Thailand)",
       "Rank 5 - Mixed Doubles with Anas Baig, Teqball World Series 2023 (Quy Nhon, Vietnam)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "chelseadsilva",
-    "real": true,
     "name": "Chelsea Dsilva",
     "initials": "CD",
     "categories": [
@@ -330,13 +287,10 @@
     "club": "Teqball Mumbai (Alumni)",
     "achievements": [
       "Rank 5 - Women's Doubles with Quimcy Dsouza, Thailand Tour 2023 (Koh Samui, Thailand)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true
+    ]
   },
   {
     "id": "aditisingh",
-    "real": true,
     "name": "Aditi Singh",
     "initials": "AS",
     "categories": [
@@ -349,14 +303,10 @@
     "achievements": [
       "Silver - Women's Doubles with Heena Shah, Senior National Teqball Championship 2022 (Erode)",
       "Bronze - Mixed Doubles with Vinit Jain, Senior National Teqball Championship 2022 (Erode)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "bhumideshmukh",
-    "real": true,
     "name": "Bhumi Deshmukh",
     "initials": "BD",
     "categories": [
@@ -375,14 +325,10 @@
       "Bronze - Mixed Doubles with Pratyaksh Shetty, National Championship 2023 (Nashik)",
       "Bronze - Women's Doubles with Shreya Phadale, 1st Teqball Beach National Championship 2021 (India)",
       "Bronze - Mixed Doubles with Anas Baig, 1st Teqball Beach National Championship 2021 (India)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "heenashah",
-    "real": true,
     "name": "Heena Shah",
     "initials": "HS",
     "categories": [
@@ -394,14 +340,10 @@
     "club": "Teqball Mumbai (Alumni)",
     "achievements": [
       "Silver - Women's Doubles with Aditi Singh, Senior National Teqball Championship 2022 (Erode)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "libinvaliyavila",
-    "real": true,
     "name": "Libin Valiyavila",
     "initials": "LV",
     "categories": [
@@ -417,14 +359,10 @@
       "Champion Captain - Bulldogs TC, Mumbai Teq League Season 6",
       "Silver - Men's Doubles with Glenn Williams, Senior National Teqball Championship 2022 (Erode)",
       "3rd in trials - Men's Doubles with Glenn Williams, Asian Games Selection Trials 2026 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "pratyakshshetty",
-    "real": true,
     "name": "Pratyaksh Shetty",
     "initials": "PS",
     "categories": [
@@ -436,14 +374,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Bronze - Mixed Doubles with Bhumi Deshmukh, National Championship 2023 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "shreyaphadale",
-    "real": true,
     "name": "Shreya Phadale",
     "initials": "SP",
     "categories": [
@@ -455,14 +389,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "Bronze - Women's Doubles with Bhumi Deshmukh, 1st Teqball Beach National Championship 2021 (India)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "dishitjain",
-    "real": true,
     "name": "Dishit Jain",
     "initials": "DJ",
     "categories": [
@@ -477,14 +407,10 @@
       "Champion Captain - Hustle TC, Mumbai Teq League Season 3",
       "Rank 17 - Doubles with Glenn Williams, Teqball World Series 2022 (Paris, France)",
       "Rank 17 - Doubles with Vinit Jain, Teqball World Series 2022 (Poland)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "chiragdas",
-    "real": true,
     "name": "Chirag Das",
     "initials": "CD",
     "categories": [
@@ -498,14 +424,10 @@
     "achievements": [
       "Rank 9 - Men's Doubles with Vinit Jain, Teqball World Series 2023 (Quy Nhon, Vietnam)",
       "3rd in trials - Men's Doubles with Santosh Suthar, Asian Games Selection Trials 2026 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "santoshsuthar",
-    "real": true,
     "name": "Santosh Suthar",
     "initials": "SS",
     "categories": [
@@ -518,14 +440,10 @@
     "club": "Teqball Mumbai",
     "achievements": [
       "3rd in trials - Men's Doubles with Chirag Das, Asian Games Selection Trials 2026 (Nashik)"
-    ],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added from championship results. Full roster status to confirm with Teqball Mumbai."
+    ]
   },
   {
     "id": "rohannaik",
-    "real": true,
     "name": "Rohan Naik",
     "initials": "RN",
     "categories": [
@@ -535,14 +453,10 @@
     "tag": "Senior Athlete",
     "headline": "Teqball Mumbai athlete - profile pending",
     "club": "Teqball Mumbai",
-    "achievements": [],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added to the roster by Teqball Mumbai. No championship record on file yet."
+    "achievements": []
   },
   {
     "id": "vinitboliya",
-    "real": true,
     "name": "Vinit Boliya",
     "initials": "VB",
     "categories": [
@@ -552,9 +466,6 @@
     "tag": "Senior Athlete",
     "headline": "Teqball Mumbai athlete - profile pending",
     "club": "Teqball Mumbai",
-    "achievements": [],
-    "bio": "SAMPLE COPY. Space reserved for this athlete's own words on their Teqball Mumbai journey.",
-    "sampleBio": true,
-    "note": "Added to the roster by Teqball Mumbai. No championship record on file yet."
+    "achievements": []
   }
 ]
