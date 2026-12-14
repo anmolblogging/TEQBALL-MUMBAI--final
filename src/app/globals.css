@@ -1424,3 +1424,10 @@ table.data th { background: var(--bg-alt); color: var(--muted); font-family: var
 .lb-thumb:hover { opacity: .85; }
 .lb-thumb.active { opacity: 1; border-color: var(--red); }
 @media (max-width: 720px) { .lb-stage { padding: 0 8px; } .lb-nav { width: 40px; height: 40px; } .lb-prev { left: 4px; } .lb-next { right: 4px; } .lb-thumb { width: 64px; height: 46px; } }
+
+/* ===== v6: partner logos on partner tiles ===== */
+.partner-tile-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+.partner-tile-logo { position: relative; flex: 0 0 auto; width: 180px; height: 84px; display: block; }
+.partner-tile-logo img { object-fit: contain; object-position: right center; transition: transform 0.25s var(--ease); }
+.partner-tile-logo:hover img { transform: scale(1.04); }
+@media (max-width: 640px) { .partner-tile-top { flex-direction: column-reverse; gap: 16px; } .partner-tile-logo { width: 150px; height: 64px; } .partner-tile-logo img { object-position: left center; } }

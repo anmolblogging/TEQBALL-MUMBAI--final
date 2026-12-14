@@ -25,7 +25,12 @@ export default function SponsorsPage() {
           <div className="grid grid-2 reveal-group">
             {PARTNERS.map((p) => (
               <div className="partner-tile" key={p.name}>
-                <span className="role">{p.role}</span>
+                <div className="partner-tile-top">
+                  <span className="role">{p.role}</span>
+                  <a className="partner-tile-logo" href={p.url} target="_blank" rel="noopener noreferrer" aria-label={`${p.name} website`}>
+                    <Image src={p.logo} alt={p.name} fill sizes="200px" />
+                  </a>
+                </div>
                 <div>
                   <h3>
                     <a className="partner-site" href={p.url} target="_blank" rel="noopener noreferrer">
