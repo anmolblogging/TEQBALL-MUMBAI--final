@@ -103,7 +103,7 @@ export function ResultBadge({ result }: { result: string }) {
   return <span className={`result-badge ${resultKind(result)}`}>{resultLabel(result)}</span>;
 }
 
-export function PlayerCard({ p }: { p: Person }) {
+export function PlayerCard({ p, badges = true }: { p: Person; badges?: boolean }) {
   const { first, last } = splitName(p.name);
   const m = medalCount(p.name);
   const isChamp = p.categories.includes("national-champions");
@@ -111,10 +111,10 @@ export function PlayerCard({ p }: { p: Person }) {
   return (
     <Link href={`/athletes/${p.id}`} className="player-card">
       <div className="player-visual">
-        <div className="flag">
+        {badges && <div className="flag">
           {isChamp && <span className="pill pill--gold">National champion</span>}
           {!isChamp && isIntl && <span className="pill">International</span>}
-        </div>
+        </div>}
         <div className="player-jersey" aria-hidden><Jersey surname={last} uid={`card-${p.id}`} /></div>
         {(m.gold + m.silver + m.bronze) > 0 && (
           <div className="player-medals" aria-label="National medals">

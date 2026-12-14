@@ -83,7 +83,7 @@ export default function Home() {
         <div className="container">
           <SectionHead eyebrow="The squad" title={<>Meet the <span className="accent">athletes</span></>} link="/athletes" linkLabel="Full squad" />
           <div className="player-grid reveal-group">
-            {FEATURED.map((p) => <PlayerCard key={p.id} p={p} />)}
+            {FEATURED.map((p) => <PlayerCard key={p.id} p={p} badges={false} />)}
           </div>
         </div>
       </section>

@@ -1,5 +1,5 @@
+import Gallery from "@/components/Gallery";
 import type { Metadata } from "next";
-import Image from "next/image";
 import { PageHero, SectionHead, Btn } from "@/components/ui";
 import { Calendar, Pin } from "@/components/icons";
 import { CLUB, RECORDS, resultKind } from "@/data";
@@ -62,16 +62,7 @@ export default function EventsPage() {
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Gallery" title={<>From the <span className="accent">road</span></>} link={CLUB.instagram} linkLabel="More on Instagram" />
-          <div className="gallery reveal-group">
-            <figure>
-              <Image src="/images/nationals-nashik-2025.jpg" alt="Teqball Mumbai squad at the 6th Teqball Open National Championship" fill sizes="(max-width: 960px) 100vw, 720px" />
-              <figcaption>The squad at the 6th Teqball Open National Championship, Nashik, June 2025.</figcaption>
-            </figure>
-            <figure>
-              <Image src="/images/vinit-ronaldinho-2019-v2.jpg" alt="Vinit Jain with Ronaldinho" fill sizes="(max-width: 960px) 100vw, 480px" style={{ objectPosition: "center 20%" }} />
-              <figcaption>Vinit Jain with Ronaldinho, Asian-Pacific Teqball Cup, China, 2019.</figcaption>
-            </figure>
-          </div>
+          <Gallery />
         </div>
       </section>
     </>
